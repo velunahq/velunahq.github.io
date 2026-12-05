@@ -79,7 +79,7 @@
   --bdr:         rgba(255, 255, 255, 0.08);
   --bdr2:        rgba(255, 255, 255, 0.13);
   --bdr3:        rgba(255, 255, 255, 0.22);
-  --nav-h:       68px;
+  --nav-h:       80px;
   --max:         1160px;
   --serif:       'Fraunces', serif;
   --sans:        'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -142,30 +142,34 @@ code { font-family: var(--mono); font-size: 0.88em; }
 ------------------------------------------------------------- */
 nav {
   position: fixed; top: 0; left: 0; right: 0;
-  height: var(--nav-h);
-  background: rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border-bottom: 1px solid var(--bdr);
-  display: flex; align-items: center;
-  padding: 0 clamp(20px, 5%, 48px);
+  padding: calc(14px + env(safe-area-inset-top, 0px)) clamp(12px, 3vw, 28px) 0;
   z-index: 1000;
-  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
-nav.scrolled {
-  background: rgba(4, 4, 6, 0.82);
-  border-bottom-color: var(--bdr2);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
 }
 .nav-inner {
+  pointer-events: auto;
   width: 100%; max-width: var(--max); margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between;
+  height: 60px;
+  padding: 0 10px 0 18px;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+  border-radius: 9999px;
+  background: rgba(14, 14, 18, 0.55);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--bdr);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+nav.scrolled .nav-inner {
+  background: rgba(10, 10, 13, 0.82);
+  border-color: var(--bdr2);
+  box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 255, 255, 0.05) inset;
 }
 .nav-brand {
   display: flex; align-items: center; gap: 10px;
   font-family: var(--sans); font-size: 16px; font-weight: 600;
   letter-spacing: -0.02em; color: var(--fg);
-  text-transform: lowercase; flex-shrink: 0;
+  text-transform: lowercase; flex-shrink: 0; justify-self: start;
   transition: opacity 0.2s ease;
 }
 .nav-brand:hover { opacity: 0.85; }
@@ -178,7 +182,7 @@ nav.scrolled {
 .nav-link {
   position: relative;
   font-size: 14px; font-weight: 500; color: var(--fg2);
-  padding: 8px 16px; border-radius: 8px;
+  padding: 8px 14px; border-radius: 9999px;
   letter-spacing: -0.01em;
   transition: color 0.2s ease, background 0.2s ease;
   white-space: nowrap;
@@ -186,7 +190,7 @@ nav.scrolled {
 .nav-link:hover { color: var(--fg); background: rgba(255, 255, 255, 0.05); }
 .nav-link.active { color: var(--fg); }
 .nav-link.active::after {
-  content: ''; position: absolute; left: 16px; right: 16px; bottom: 2px;
+  content: ''; position: absolute; left: 14px; right: 14px; bottom: 3px;
   height: 2px; background: var(--accent); border-radius: 1px;
 }
 
@@ -207,7 +211,7 @@ nav.scrolled {
   100% { background-position-x: 0; }
 }
 
-.nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; justify-self: end; }
 
 .gh-btn {
   display: inline-flex;
@@ -216,8 +220,8 @@ nav.scrolled {
   font-size: 13px;
   font-weight: 500;
   color: var(--fg2);
-  padding: 8px 14px;
-  border-radius: 8px;
+  height: 40px; padding: 0 16px;
+  border-radius: 9999px;
   border: 1px solid var(--bdr);
   background: rgba(255, 255, 255, 0.03);
   transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
@@ -238,11 +242,13 @@ nav.scrolled {
 .gh-star-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  margin-left: 3px;
+  gap: 5px;
+  margin-left: 4px; padding-left: 12px;
+  border-left: 1px solid var(--bdr2);
+  align-self: stretch;
   color: var(--fg);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1;
 }
 
@@ -257,17 +263,22 @@ nav.scrolled {
 
 .dl-nav-btn {
   display: inline-flex; align-items: center; gap: 7px;
-  font-size: 13px; font-weight: 600; color: #000000;
-  padding: 8px 18px; border-radius: 9999px;
+  font-size: 14px; font-weight: 600; color: #000000;
+  height: 40px; padding: 0 22px; border-radius: 9999px;
   background: transparent;
   transition: opacity 0.2s ease, transform 0.15s ease;
   white-space: nowrap;
 }
 .dl-nav-btn:hover { opacity: 1; transform: translateY(-1px); }
+.dl-nav-btn.blob-btn::before { border: 0; }
+.dl-nav-btn.blob-btn::after { display: none; }
+.dl-nav-btn .blob-btn__inner { background: var(--accent); }
+.dl-nav-btn .blob-btn__blob { background: #fbbf24; }
 
 .ham {
   display: none; flex-direction: column; gap: 5px;
-  padding: 8px; border-radius: 8px; cursor: pointer;
+  align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 9999px; cursor: pointer;
   background: rgba(255, 255, 255, 0.04); border: 1px solid var(--bdr);
 }
 .ham span { display: block; width: 18px; height: 1.5px; background: var(--fg2); border-radius: 2px; transition: background 0.2s; }
@@ -1243,6 +1254,8 @@ footer {
    RESPONSIVE STYLES
 ------------------------------------------------------------- */
 @media (max-width: 960px) {
+  :root { --nav-h: 76px; }
+  .nav-inner { display: flex; justify-content: space-between; height: 56px; padding: 0 8px 0 14px; }
   .nav-links { display: none; }
   .ham { display: flex; }
   .features-grid { grid-template-columns: 1fr 1fr; }
@@ -1260,9 +1273,14 @@ footer {
   .hero-desc { font-size: 15px; }
   .hero-ctas { flex-direction: column; width: 100%; }
   .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+  nav { padding-left: 10px; padding-right: 10px; }
+  .nav-inner { height: 52px; padding: 0 6px 0 12px; }
+  .nav-logo { width: 26px; height: 26px; }
   .dl-nav-btn { display: none; }
   .gh-btn .gh-text { display: none; }
-  .gh-btn { padding: 8px 10px; }
+  .gh-btn { height: 38px; padding: 0 12px; }
+  .gh-star-wrap { margin-left: 0; padding-left: 10px; }
+  .ham { width: 38px; height: 38px; }
   .features-grid { grid-template-columns: 1fr; gap: 12px; }
   .community-grid { grid-template-columns: 1fr; }
   .footer-top { grid-template-columns: 1fr; gap: 32px; }
@@ -1276,6 +1294,11 @@ footer {
   .dl-card, .comm-card { padding: 26px 22px; }
   .faq-list summary { font-size: 16px; }
   .section { padding-top: 72px; padding-bottom: 72px; }
+}
+@media (max-width: 380px) {
+  .gh-btn svg.gh-icon { display: none; }
+  .gh-star-wrap { border-left: 0; padding-left: 0; }
+  .nav-brand { font-size: 15px; }
 }
 </style>
 </head>
