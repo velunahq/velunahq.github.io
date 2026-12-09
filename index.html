@@ -1,38 +1,43 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<script>document.documentElement.classList.add("js")</script>
-<title>Veluna - Free, Open-Source and Ad-Free Music Player</title>
-<meta name="description" content="Veluna is the ultimate free, open-source, ad-free desktop music streaming app for Windows, macOS and Linux. Stream millions of tracks powered by YouTube, enjoy high-fidelity audio, synced lyrics, and offline downloads with zero paywalls or tracking.">
-<meta name="keywords" content="music player, free music player, ad-free music, spotify alternative, free spotify alternative, ad free spotify alternative, apple music alternative, youtube music alternative, tidal alternative, youtube music desktop, youtube music client, desktop youtube music, stream youtube music, free music streaming, open source music player, high fidelity music, lossless audio, mp3 player, music downloader, youtube music downloader, mp3 downloader, offline music downloader, synchronized lyrics, lrc lyrics, audio equalizer, discord rich presence music, mpris music player, crossfade music player, spotify playlist import, exportify csv import, privacy music player, zero tracking music, tauri music player, veluna, veluna player, veluna music, desktop music streamer, windows music player, linux music player, mac music player, macos music player">
-<meta name="author" content="rry0ku">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://velunahq.github.io/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Veluna - Free, Open-Source and Ad-Free Music Player</title>
+  <meta name="description"
+    content="Veluna is the ultimate free, open-source, ad-free desktop music streaming app for Windows, macOS and Linux. Stream millions of tracks powered by YouTube, enjoy high-fidelity audio, synced lyrics, and offline downloads with zero paywalls or tracking.">
+  <meta name="keywords"
+    content="music player, free music player, ad-free music, spotify alternative, free spotify alternative, ad free spotify alternative, apple music alternative, youtube music alternative, tidal alternative, youtube music desktop, youtube music client, desktop youtube music, stream youtube music, free music streaming, open source music player, high fidelity music, lossless audio, mp3 player, music downloader, youtube music downloader, mp3 downloader, offline music downloader, synchronized lyrics, lrc lyrics, audio equalizer, discord rich presence music, mpris music player, crossfade music player, spotify playlist import, exportify csv import, privacy music player, zero tracking music, tauri music player, veluna, veluna player, veluna music, desktop music streamer, windows music player, linux music player, mac music player, macos music player">
+  <meta name="author" content="rry0ku">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://velunahq.github.io/">
 
-<!-- Open Graph / Facebook -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Veluna">
-<meta property="og:title" content="Veluna - Free, Open-Source and Ad-Free Music Player">
-<meta property="og:description" content="Stream millions of songs with zero ads, zero paywalls, and zero tracking. High-fidelity audio, offline downloads, and synced lyrics for Windows, macOS and Linux.">
-<meta property="og:url" content="https://velunahq.github.io/">
-<meta property="og:image" content="https://velunahq.github.io/og-image.png?v=2">
-<meta property="og:image:width" content="1909">
-<meta property="og:image:height" content="988">
-<meta property="og:image:alt" content="Veluna Desktop Music Player Interface">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Veluna">
+  <meta property="og:title" content="Veluna - Free, Open-Source and Ad-Free Music Player">
+  <meta property="og:description"
+    content="Stream millions of songs with zero ads, zero paywalls, and zero tracking. High-fidelity audio, offline downloads, and synced lyrics for Windows, macOS and Linux.">
+  <meta property="og:url" content="https://velunahq.github.io/">
+  <meta property="og:image" content="https://velunahq.github.io/og-image.png?v=2">
+  <meta property="og:image:width" content="1909">
+  <meta property="og:image:height" content="988">
+  <meta property="og:image:alt" content="Veluna Desktop Music Player Interface">
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Veluna - Free, Open-Source and Ad-Free Music Player">
-<meta name="twitter:description" content="Stream millions of songs with zero ads, zero paywalls, and zero tracking. High-fidelity audio, offline downloads, and synced lyrics for Windows, macOS and Linux.">
-<meta name="twitter:image" content="https://velunahq.github.io/og-image.png?v=2">
-<meta name="twitter:image:alt" content="Veluna Desktop Music Player Interface">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Veluna - Free, Open-Source and Ad-Free Music Player">
+  <meta name="twitter:description"
+    content="Stream millions of songs with zero ads, zero paywalls, and zero tracking. High-fidelity audio, offline downloads, and synced lyrics for Windows, macOS and Linux.">
+  <meta name="twitter:image" content="https://velunahq.github.io/og-image.png?v=2">
+  <meta name="twitter:image:alt" content="Veluna Desktop Music Player Interface">
 
-<!-- Structured Data (JSON-LD) for Google Rich Snippets -->
-<script type="application/ld+json">
+  <!-- Structured Data (JSON-LD) for Google Rich Snippets -->
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -57,1956 +62,2865 @@
   }
 }
 </script>
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" href="veluna_icon.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
-<link rel="shortcut icon" href="favicon.ico?v=2">
-<link rel="preload" as="image" href="screenshots/ss1.png" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg:          #000000;
-  --bg2:         #08080a;
-  --bg3:         #101014;
-  --bg4:         #17171d;
-  --fg:          #f4f4f6;
-  --fg2:         #a1a1aa;
-  --fg3:         #8b8b95;
-  --fg4:         #6b6b75;
-  --bdr:         rgba(255, 255, 255, 0.08);
-  --bdr2:        rgba(255, 255, 255, 0.13);
-  --bdr3:        rgba(255, 255, 255, 0.22);
-  --nav-h:       80px;
-  --max:         1160px;
-  --serif:       'Fraunces', serif;
-  --sans:        'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --mono:        ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --r-sm:        6px;
-  --r:           10px;
-  --r-lg:        16px;
-  --r-xl:        22px;
-  --accent:      #f59e0b;
-  --accent-dim:  #b45309;
-  --accent-glow: rgba(245, 158, 11, 0.32);
-}
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+  <link rel="icon" type="image/png" href="veluna_icon.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
+  <link rel="shortcut icon" href="favicon.ico?v=2">
+  <link rel="preload" as="image" href="screenshots/ss1.png" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Geist:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #000000;
+      --bg2: #08080a;
+      --bg3: #101014;
+      --bg4: #17171d;
+      --fg: #f4f4f6;
+      --fg2: #a1a1aa;
+      --fg3: #8b8b95;
+      --fg4: #6b6b75;
+      --bdr: rgba(255, 255, 255, 0.08);
+      --bdr2: rgba(255, 255, 255, 0.13);
+      --bdr3: rgba(255, 255, 255, 0.22);
+      --nav-h: 80px;
+      --max: 1160px;
+      --serif: 'Fraunces', serif;
+      --sans: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --r-sm: 6px;
+      --r: 10px;
+      --r-lg: 16px;
+      --r-xl: 22px;
+      --accent: #f59e0b;
+      --accent-dim: #b45309;
+      --accent-glow: rgba(245, 158, 11, 0.32);
+    }
 
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); font-size: 16px; background-color: var(--bg); -webkit-text-size-adjust: 100%; }
-.no-scrollbar::-webkit-scrollbar { display: none; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-body {
-  background: var(--bg);
-  color: var(--fg);
-  font-family: var(--sans);
-  line-height: 1.6;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-h) + 12px);
+      font-size: 16px;
+      background-color: var(--bg);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
 
 
-a { color: inherit; text-decoration: none; }
-button { font-family: var(--sans); cursor: pointer; border: none; background: none; }
-img { max-width: 100%; display: block; }
-strong { font-weight: 600; color: var(--fg); }
-code { font-family: var(--mono); font-size: 0.88em; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-  border-radius: 4px;
-}
+    button {
+      font-family: var(--sans);
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
-}
+    img {
+      max-width: 100%;
+      display: block;
+    }
 
-#progress-bar {
-  position: fixed; top: 0; left: 0;
-  width: 0%; height: 1.5px;
-  background: linear-gradient(90deg, #f59e0b, #fbbf24);
-  z-index: 9999; pointer-events: none;
-  transition: width 0.08s linear;
-}
+    strong {
+      font-weight: 600;
+      color: var(--fg);
+    }
 
-/* -------------------------------------------------------------
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 1.5px;
+      background: linear-gradient(90deg, #f59e0b, #fbbf24);
+      z-index: 9999;
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    /* -------------------------------------------------------------
    TRANSPARENT BLURRY NAVBAR
 ------------------------------------------------------------- */
-nav {
-  position: fixed; top: 0; left: 0; right: 0;
-  padding: calc(14px + env(safe-area-inset-top, 0px)) clamp(12px, 3vw, 28px) 0;
-  z-index: 1000;
-  pointer-events: none;
-}
-.nav-inner {
-  pointer-events: auto;
-  width: 100%; max-width: var(--max); margin: 0 auto;
-  height: 60px;
-  padding: 0 10px 0 18px;
-  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
-  border-radius: 9999px;
-  background: rgba(14, 14, 18, 0.55);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid var(--bdr);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
-  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
-nav.scrolled .nav-inner {
-  background: rgba(10, 10, 13, 0.82);
-  border-color: var(--bdr2);
-  box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 255, 255, 0.05) inset;
-}
-.nav-brand {
-  display: flex; align-items: center; gap: 10px;
-  font-family: var(--sans); font-size: 16px; font-weight: 600;
-  letter-spacing: -0.02em; color: var(--fg);
-  text-transform: lowercase; flex-shrink: 0; justify-self: start;
-  transition: opacity 0.2s ease;
-}
-.nav-brand:hover { opacity: 0.85; }
-.nav-logo { width: 28px; height: 28px; border-radius: 6px; flex-shrink: 0; display: block; object-fit: contain; image-rendering: -webkit-optimize-contrast; }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: calc(14px + env(safe-area-inset-top, 0px)) clamp(12px, 3vw, 28px) 0;
+      z-index: 1000;
+      pointer-events: none;
+    }
 
-.nav-links {
-  display: flex; align-items: center;
-  gap: 4px;
-}
-.nav-link {
-  position: relative;
-  font-size: 14px; font-weight: 500; color: var(--fg2);
-  padding: 8px 14px; border-radius: 9999px;
-  letter-spacing: -0.01em;
-  transition: color 0.2s ease, background 0.2s ease;
-  white-space: nowrap;
-}
-.nav-link:hover { color: var(--fg); background: rgba(255, 255, 255, 0.05); }
-.nav-link.active { color: var(--fg); }
-.nav-link.active::after {
-  content: ''; position: absolute; left: 14px; right: 14px; bottom: 3px;
-  height: 2px; background: var(--accent); border-radius: 1px;
-}
+    .nav-inner {
+      pointer-events: auto;
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      height: 60px;
+      padding: 0 10px 0 18px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      border-radius: 9999px;
+      background: rgba(14, 14, 18, 0.55);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid var(--bdr);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+      transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
 
-/* Wave underline sweep on nav link hover */
-.nav-link::before {
-  content: '';
-  position: absolute; left: 12px; right: 12px; bottom: 2px; height: 20px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 50'%3E%3Cpath fill='none' stroke='%23f59e0b' stroke-width='3' d='M0,47.585c0,0,97.5,0,130,0c13.75,0,28.74-38.778,46.168-19.416C192.669,46.5,243.603,47.585,260,47.585c31.821,0,130,0,130,0'/%3E%3C/svg%3E") repeat-x 0 0 / 156px 20px;
-  opacity: 0; pointer-events: none;
-  transition: opacity 0.2s ease;
-}
-@media (hover: hover) {
-  .nav-link:not(.active):hover::before { opacity: 1; animation: nav-wave 0.9s ease; }
-}
-.nav-link:not(.active):focus-visible::before { opacity: 1; }
-@keyframes nav-wave {
-  0%   { background-position-x: 156px; }
-  100% { background-position-x: 0; }
-}
+    nav.scrolled .nav-inner {
+      background: rgba(10, 10, 13, 0.82);
+      border-color: var(--bdr2);
+      box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.9), 0 1px 0 rgba(255, 255, 255, 0.05) inset;
+    }
 
-.nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; justify-self: end; }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--sans);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--fg);
+      text-transform: lowercase;
+      flex-shrink: 0;
+      justify-self: start;
+      transition: opacity 0.2s ease;
+    }
 
-.gh-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--fg2);
-  height: 40px; padding: 0 16px;
-  border-radius: 9999px;
-  border: 1px solid var(--bdr);
-  background: rgba(255, 255, 255, 0.03);
-  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-  white-space: nowrap;
-}
-.gh-btn:hover {
-  color: var(--fg);
-  border-color: var(--bdr2);
-  background: rgba(255, 255, 255, 0.07);
-}
-.gh-btn svg.gh-icon,
-.gh-btn > svg:first-child {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-}
+    .nav-brand:hover {
+      opacity: 0.85;
+    }
 
-.gh-star-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  margin-left: 4px; padding-left: 12px;
-  border-left: 1px solid var(--bdr2);
-  align-self: stretch;
-  color: var(--fg);
-  font-weight: 600;
-  font-size: 13px;
-  line-height: 1;
-}
+    .nav-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      flex-shrink: 0;
+      display: block;
+      object-fit: contain;
+      image-rendering: -webkit-optimize-contrast;
+    }
 
-.gh-star-icon {
-  width: 13px;
-  height: 13px;
-  color: #fbbf24;
-  fill: #fbbf24;
-  flex-shrink: 0;
-  filter: drop-shadow(0 0 3px rgba(251, 191, 36, 0.45));
-}
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
 
-.dl-nav-btn {
-  display: inline-flex; align-items: center; gap: 7px;
-  font-size: 14px; font-weight: 600; color: #000000;
-  height: 40px; padding: 0 22px; border-radius: 9999px;
-  background: transparent;
-  transition: opacity 0.2s ease, transform 0.15s ease;
-  white-space: nowrap;
-}
-.dl-nav-btn:hover { opacity: 1; transform: translateY(-1px); }
-.dl-nav-btn.blob-btn::before { border: 0; }
-.dl-nav-btn.blob-btn::after { display: none; }
-.dl-nav-btn .blob-btn__inner { background: var(--accent); }
-.dl-nav-btn .blob-btn__blob { background: #fbbf24; }
+    .nav-link {
+      position: relative;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--fg2);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      letter-spacing: -0.01em;
+      transition: color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
 
-.ham {
-  display: none; flex-direction: column; gap: 5px;
-  align-items: center; justify-content: center;
-  width: 40px; height: 40px; border-radius: 9999px; cursor: pointer;
-  background: rgba(255, 255, 255, 0.04); border: 1px solid var(--bdr);
-}
-.ham span { display: block; width: 18px; height: 1.5px; background: var(--fg2); border-radius: 2px; transition: background 0.2s; }
-.ham:hover span { background: var(--fg); }
+    .nav-link:hover {
+      color: var(--fg);
+      background: rgba(255, 255, 255, 0.05);
+    }
 
-/* Mobile navigation drawer */
-.mobile-overlay {
-  display: none; position: fixed; inset: 0;
-  background: rgba(0, 0, 0, 0.7); z-index: 1098;
-  backdrop-filter: blur(8px);
-}
-.mobile-overlay.open { display: block; }
+    .nav-link.active {
+      color: var(--fg);
+    }
 
-.mobile-nav {
-  display: flex; flex-direction: column;
-  position: fixed; top: 0; right: 0; bottom: 0;
-  width: min(300px, 82vw);
-  background: rgba(12, 12, 16, 0.96);
-  backdrop-filter: blur(24px);
-  border-left: 1px solid var(--bdr);
-  padding: 24px 20px; gap: 6px; z-index: 1099;
-  transform: translateX(100%); visibility: hidden;
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s 0.3s;
-  overflow-y: auto;
-}
-.mobile-nav.open { transform: translateX(0); visibility: visible; transition-delay: 0s; }
-.mobile-nav-header {
-  display: flex; align-items: center; justify-content: space-between;
-  margin-bottom: 24px; padding-bottom: 16px;
-  border-bottom: 1px solid var(--bdr);
-}
-.mobile-nav-brand {
-  font-size: 16px; font-weight: 600;
-  color: var(--fg); letter-spacing: -0.02em;
-}
-.mobile-close {
-  width: 32px; height: 32px; border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05); border: 1px solid var(--bdr);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--fg3); cursor: pointer; flex-shrink: 0;
-}
-.mobile-close:hover { background: rgba(255, 255, 255, 0.1); color: var(--fg); }
-.mobile-close svg { width: 15px; height: 15px; }
-.mobile-nav a {
-  font-size: 15px; font-weight: 500; color: var(--fg2);
-  padding: 12px 14px; border-radius: 8px;
-  transition: color 0.2s, background 0.2s;
-}
-.mobile-nav a:hover { color: var(--fg); background: rgba(255, 255, 255, 0.06); }
-.mobile-nav a.m-dl {
-  margin-top: 18px; background: #ffffff; color: #000000;
-  font-size: 14px; font-weight: 600; text-align: center;
-  border-radius: 9999px; padding: 13px;
-}
-.mobile-nav a.m-dl:hover { opacity: 0.9; }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 3px;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 1px;
+    }
 
-/* -------------------------------------------------------------
+    /* Wave underline sweep on nav link hover */
+    .nav-link::before {
+      content: '';
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 2px;
+      height: 20px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 50'%3E%3Cpath fill='none' stroke='%23f59e0b' stroke-width='3' d='M0,47.585c0,0,97.5,0,130,0c13.75,0,28.74-38.778,46.168-19.416C192.669,46.5,243.603,47.585,260,47.585c31.821,0,130,0,130,0'/%3E%3C/svg%3E") repeat-x 0 0 / 156px 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    @media (hover: hover) {
+      .nav-link:not(.active):hover::before {
+        opacity: 1;
+        animation: nav-wave 0.9s ease;
+      }
+    }
+
+    .nav-link:not(.active):focus-visible::before {
+      opacity: 1;
+    }
+
+    @keyframes nav-wave {
+      0% {
+        background-position-x: 156px;
+      }
+
+      100% {
+        background-position-x: 0;
+      }
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      justify-self: end;
+    }
+
+    .gh-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--fg2);
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 9999px;
+      border: 1px solid var(--bdr);
+      background: rgba(255, 255, 255, 0.03);
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .gh-btn:hover {
+      color: var(--fg);
+      border-color: var(--bdr2);
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .gh-btn svg.gh-icon,
+    .gh-btn>svg:first-child {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .gh-star-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-left: 4px;
+      padding-left: 12px;
+      border-left: 1px solid var(--bdr2);
+      align-self: stretch;
+      color: var(--fg);
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    .gh-star-icon {
+      width: 13px;
+      height: 13px;
+      color: #fbbf24;
+      fill: #fbbf24;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 3px rgba(251, 191, 36, 0.45));
+    }
+
+    .dl-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #000000;
+      height: 40px;
+      padding: 0 22px;
+      border-radius: 9999px;
+      background: transparent;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .dl-nav-btn:hover {
+      opacity: 1;
+      transform: translateY(-1px);
+    }
+
+    .dl-nav-btn.blob-btn::before {
+      border: 0;
+    }
+
+    .dl-nav-btn.blob-btn::after {
+      display: none;
+    }
+
+    .dl-nav-btn .blob-btn__inner {
+      background: var(--accent);
+    }
+
+    .dl-nav-btn .blob-btn__blob {
+      background: #fbbf24;
+    }
+
+    .ham {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 9999px;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--bdr);
+    }
+
+    .ham span {
+      display: block;
+      width: 18px;
+      height: 1.5px;
+      background: var(--fg2);
+      border-radius: 2px;
+      transition: background 0.2s;
+    }
+
+    .ham:hover span {
+      background: var(--fg);
+    }
+
+    /* Mobile navigation drawer */
+    .mobile-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 1098;
+      backdrop-filter: blur(8px);
+    }
+
+    .mobile-overlay.open {
+      display: block;
+    }
+
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(300px, 82vw);
+      background: rgba(12, 12, 16, 0.96);
+      backdrop-filter: blur(24px);
+      border-left: 1px solid var(--bdr);
+      padding: 24px 20px;
+      gap: 6px;
+      z-index: 1099;
+      transform: translateX(100%);
+      visibility: hidden;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s 0.3s;
+      overflow-y: auto;
+    }
+
+    .mobile-nav.open {
+      transform: translateX(0);
+      visibility: visible;
+      transition-delay: 0s;
+    }
+
+    .mobile-nav-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--bdr);
+    }
+
+    .mobile-nav-brand {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+    }
+
+    .mobile-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--bdr);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--fg3);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .mobile-close:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--fg);
+    }
+
+    .mobile-close svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .mobile-nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--fg2);
+      padding: 12px 14px;
+      border-radius: 8px;
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--fg);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .mobile-nav a.m-dl {
+      margin-top: 18px;
+      background: #ffffff;
+      color: #000000;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 9999px;
+      padding: 13px;
+    }
+
+    .mobile-nav a.m-dl:hover {
+      opacity: 0.9;
+    }
+
+    /* -------------------------------------------------------------
    HERO SECTION WITH CURVED HORIZON STAGE
 ------------------------------------------------------------- */
-.hero {
-  position: relative;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  padding-top: calc(var(--nav-h) + 64px);
-  padding-bottom: 72px;
-  overflow: hidden;
-  background: transparent;
-  z-index: 2;
-}
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: calc(var(--nav-h) + 64px);
+      padding-bottom: 72px;
+      overflow: hidden;
+      background: transparent;
+      z-index: 2;
+    }
 
-/* Animated subtle ambient glows */
-.hero-bg-glows {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 1;
-}
+    /* Animated subtle ambient glows */
+    .hero-bg-glows {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
 
-.glow-orb {
-  position: absolute;
-  border-radius: 50%;
-  pointer-events: none;
-  will-change: transform, opacity;
-}
+    .glow-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
 
-.glow-orb-1 {
-  top: 26%;
-  left: 50%;
-  width: min(960px, 95vw);
-  height: 540px;
-  background: radial-gradient(ellipse at center, rgba(245, 158, 11, 0.36) 0%, rgba(217, 119, 6, 0.18) 40%, rgba(245, 158, 11, 0.05) 65%, transparent 80%);
-  filter: blur(48px);
-  transform: translate(-50%, -50%);
-  animation: orb-drift-1 7s ease-in-out infinite alternate;
-}
+    .glow-orb-1 {
+      top: 26%;
+      left: 50%;
+      width: min(960px, 95vw);
+      height: 540px;
+      background: radial-gradient(ellipse at center, rgba(245, 158, 11, 0.36) 0%, rgba(217, 119, 6, 0.18) 40%, rgba(245, 158, 11, 0.05) 65%, transparent 80%);
+      filter: blur(48px);
+      transform: translate(-50%, -50%);
+      animation: orb-drift-1 7s ease-in-out infinite alternate;
+    }
 
-.glow-orb-2 {
-  top: 16%;
-  left: 32%;
-  width: min(760px, 82vw);
-  height: 460px;
-  background: radial-gradient(ellipse at center, rgba(251, 191, 36, 0.28) 0%, rgba(245, 158, 11, 0.12) 45%, transparent 70%);
-  filter: blur(48px);
-  transform: translate(-50%, -50%);
-  animation: orb-drift-2 9s ease-in-out infinite alternate;
-}
+    .glow-orb-2 {
+      top: 16%;
+      left: 32%;
+      width: min(760px, 82vw);
+      height: 460px;
+      background: radial-gradient(ellipse at center, rgba(251, 191, 36, 0.28) 0%, rgba(245, 158, 11, 0.12) 45%, transparent 70%);
+      filter: blur(48px);
+      transform: translate(-50%, -50%);
+      animation: orb-drift-2 9s ease-in-out infinite alternate;
+    }
 
-.glow-orb-3 {
-  top: 64%;
-  left: 50%;
-  width: min(1200px, 98vw);
-  height: 560px;
-  background: radial-gradient(ellipse at center, rgba(245, 158, 11, 0.38) 0%, rgba(217, 119, 6, 0.2) 45%, transparent 75%);
-  filter: blur(48px);
-  transform: translate(-50%, -50%);
-  animation: orb-drift-3 6s ease-in-out infinite alternate;
-}
+    .glow-orb-3 {
+      top: 64%;
+      left: 50%;
+      width: min(1200px, 98vw);
+      height: 560px;
+      background: radial-gradient(ellipse at center, rgba(245, 158, 11, 0.38) 0%, rgba(217, 119, 6, 0.2) 45%, transparent 75%);
+      filter: blur(48px);
+      transform: translate(-50%, -50%);
+      animation: orb-drift-3 6s ease-in-out infinite alternate;
+    }
 
-@keyframes orb-drift-1 {
-  0% {
-    transform: translate(-50%, -50%) scale(1) rotate(0deg);
-    opacity: 0.85;
-  }
-  50% {
-    transform: translate(-45%, -55%) scale(1.18) rotate(18deg);
-    opacity: 1;
-  }
-  100% {
-    transform: translate(-55%, -45%) scale(0.9) rotate(-16deg);
-    opacity: 0.8;
-  }
-}
+    @keyframes orb-drift-1 {
+      0% {
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+        opacity: 0.85;
+      }
 
-@keyframes orb-drift-2 {
-  0% {
-    transform: translate(-50%, -50%) scale(0.92);
-    opacity: 0.7;
-  }
-  50% {
-    transform: translate(-40%, -46%) scale(1.22);
-    opacity: 1;
-  }
-  100% {
-    transform: translate(-58%, -54%) scale(0.88);
-    opacity: 0.65;
-  }
-}
+      50% {
+        transform: translate(-45%, -55%) scale(1.18) rotate(18deg);
+        opacity: 1;
+      }
 
-@keyframes orb-drift-3 {
-  0% {
-    transform: translate(-50%, -50%) scale(0.92);
-    opacity: 0.8;
-  }
-  50% {
-    transform: translate(-50%, -43%) scale(1.15);
-    opacity: 1;
-  }
-  100% {
-    transform: translate(-50%, -50%) scale(0.92);
-    opacity: 0.8;
-  }
-}
+      100% {
+        transform: translate(-55%, -45%) scale(0.9) rotate(-16deg);
+        opacity: 0.8;
+      }
+    }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 900px;
-  margin: 0 auto;
-  text-align: center;
-  padding: 0 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+    @keyframes orb-drift-2 {
+      0% {
+        transform: translate(-50%, -50%) scale(0.92);
+        opacity: 0.7;
+      }
 
-.hero-proof {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 14px;
-  margin-bottom: 24px;
-  font-family: var(--sans);
-  font-size: 13px;
-  color: var(--fg3);
-  letter-spacing: 0.01em;
-}
-.hero-proof-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-.hero-proof-item svg {
-  width: 14px;
-  height: 14px;
-  color: var(--accent);
-  flex-shrink: 0;
-}
-.hero-proof-item strong {
-  color: var(--fg);
-  font-weight: 600;
-}
-.hero-proof-sep {
-  color: var(--bdr3);
-}
+      50% {
+        transform: translate(-40%, -46%) scale(1.22);
+        opacity: 1;
+      }
 
-.hero-title {
-  font-family: var(--serif);
-  font-size: clamp(44px, 7.6vw, 92px);
-  font-weight: 300;
-  line-height: 1;
-  letter-spacing: -0.035em;
-  color: var(--fg);
-  margin-bottom: 30px;
-  max-width: 960px;
-}
-.hero-title em {
-  font-style: italic;
-  font-weight: 300;
-  color: #ffffff;
-}
-.hero-title strong {
-  font-weight: 700;
-  font-style: normal;
-  color: #ffffff;
-}
+      100% {
+        transform: translate(-58%, -54%) scale(0.88);
+        opacity: 0.65;
+      }
+    }
 
-.hero-desc {
-  font-size: clamp(16px, 2.2vw, 20px);
-  color: #92929e;
-  line-height: 1.6;
-  max-width: 640px;
-  margin-bottom: 36px;
-  letter-spacing: -0.01em;
-}
+    @keyframes orb-drift-3 {
+      0% {
+        transform: translate(-50%, -50%) scale(0.92);
+        opacity: 0.8;
+      }
 
-.hero-ctas {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-bottom: 20px;
-}
+      50% {
+        transform: translate(-50%, -43%) scale(1.15);
+        opacity: 1;
+      }
 
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: transparent;
-  color: #000000;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  padding: 14px 30px;
-  border-radius: 9999px;
-  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.25s ease;
-}
-.btn-primary:hover {
-  transform: translateY(-2px);
-}
-.btn-primary svg { width: 17px; height: 17px; flex-shrink: 0; }
+      100% {
+        transform: translate(-50%, -50%) scale(0.92);
+        opacity: 0.8;
+      }
+    }
 
-/* -------------------------------------------------------------
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-proof {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      margin-bottom: 24px;
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--fg3);
+      letter-spacing: 0.01em;
+    }
+
+    .hero-proof-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-proof-item svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-proof-item strong {
+      color: var(--fg);
+      font-weight: 600;
+    }
+
+    .hero-proof-sep {
+      color: var(--bdr3);
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(44px, 7.6vw, 92px);
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.035em;
+      color: var(--fg);
+      margin-bottom: 30px;
+      max-width: 960px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 300;
+      color: #ffffff;
+    }
+
+    .hero-title strong {
+      font-weight: 700;
+      font-style: normal;
+      color: #ffffff;
+    }
+
+    .hero-desc {
+      font-size: clamp(16px, 2.2vw, 20px);
+      color: #92929e;
+      line-height: 1.6;
+      max-width: 640px;
+      margin-bottom: 36px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: #000000;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      padding: 14px 30px;
+      border-radius: 9999px;
+      transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    /* -------------------------------------------------------------
    GOOEY BLOB BUTTON HOVER EFFECT
 ------------------------------------------------------------- */
-.blob-btn {
-  z-index: 1;
-  position: relative;
-  text-align: center;
-  color: #000000;
-  font-weight: 600;
-  background-color: transparent !important;
-  outline: none;
-  border: none;
-  cursor: pointer;
-  border-radius: 9999px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  transition: color 0.4s ease, transform 0.2s ease, box-shadow 0.3s ease;
-  isolation: isolate;
-}
+    .blob-btn {
+      z-index: 1;
+      position: relative;
+      text-align: center;
+      color: #000000;
+      font-weight: 600;
+      background-color: transparent !important;
+      outline: none;
+      border: none;
+      cursor: pointer;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: color 0.4s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      isolation: isolate;
+    }
 
-.blob-btn::before {
-  content: '';
-  z-index: 1;
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  border: 2px solid var(--accent);
-  border-radius: 9999px;
-  pointer-events: none;
-  transition: border-color 0.3s ease;
-}
+    .blob-btn::before {
+      content: '';
+      z-index: 1;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      border: 2px solid var(--accent);
+      border-radius: 9999px;
+      pointer-events: none;
+      transition: border-color 0.3s ease;
+    }
 
-.blob-btn::after {
-  content: '';
-  z-index: -2;
-  position: absolute;
-  left: 3px;
-  top: 3px;
-  width: 100%;
-  height: 100%;
-  background: rgba(245, 158, 11, 0.4);
-  border-radius: 9999px;
-  transition: all 0.3s 0.15s ease;
-  pointer-events: none;
-}
+    .blob-btn::after {
+      content: '';
+      z-index: -2;
+      position: absolute;
+      left: 3px;
+      top: 3px;
+      width: 100%;
+      height: 100%;
+      background: rgba(245, 158, 11, 0.4);
+      border-radius: 9999px;
+      transition: all 0.3s 0.15s ease;
+      pointer-events: none;
+    }
 
-.blob-btn:hover {
-  color: #000000;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 24px rgba(245, 158, 11, 0.45);
-}
+    .blob-btn:hover {
+      color: #000000;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 24px rgba(245, 158, 11, 0.45);
+    }
 
-.blob-btn:hover::after {
-  transition: all 0.3s ease;
-  left: 0;
-  top: 0;
-  background: rgba(245, 158, 11, 0.7);
-}
+    .blob-btn:hover::after {
+      transition: all 0.3s ease;
+      left: 0;
+      top: 0;
+      background: rgba(245, 158, 11, 0.7);
+    }
 
-.blob-btn__inner {
-  z-index: -1;
-  overflow: hidden;
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: 9999px;
-  background: #ffffff;
-  pointer-events: none;
-}
+    .blob-btn__inner {
+      z-index: -1;
+      overflow: hidden;
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 9999px;
+      background: #ffffff;
+      pointer-events: none;
+    }
 
-.blob-btn__blobs {
-  position: relative;
-  display: block;
-  height: 100%;
-  filter: url('#goo');
-}
+    .blob-btn__blobs {
+      position: relative;
+      display: block;
+      height: 100%;
+      filter: url('#goo');
+    }
 
-.blob-btn__blob {
-  position: absolute;
-  top: 0;
-  width: 34%;
-  height: 100%;
-  background: var(--accent);
-  border-radius: 100%;
-  transform: translate3d(0, 150%, 0) scale(1.7);
-  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-}
+    .blob-btn__blob {
+      position: absolute;
+      top: 0;
+      width: 34%;
+      height: 100%;
+      background: var(--accent);
+      border-radius: 100%;
+      transform: translate3d(0, 150%, 0) scale(1.7);
+      transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    }
 
-@supports (filter: url('#goo')) {
-  .blob-btn__blob {
-    transform: translate3d(0, 150%, 0) scale(1.4);
-  }
-}
+    @supports (filter: url('#goo')) {
+      .blob-btn__blob {
+        transform: translate3d(0, 150%, 0) scale(1.4);
+      }
+    }
 
-.blob-btn__blob:nth-child(1) { left: 0%; transition-delay: 0s; }
-.blob-btn__blob:nth-child(2) { left: 28%; transition-delay: 0.08s; }
-.blob-btn__blob:nth-child(3) { left: 56%; transition-delay: 0.16s; }
-.blob-btn__blob:nth-child(4) { left: 84%; transition-delay: 0.24s; }
+    .blob-btn__blob:nth-child(1) {
+      left: 0%;
+      transition-delay: 0s;
+    }
 
-.blob-btn:hover .blob-btn__blob {
-  transform: translateZ(0) scale(1.7);
-}
+    .blob-btn__blob:nth-child(2) {
+      left: 28%;
+      transition-delay: 0.08s;
+    }
 
-@supports (filter: url('#goo')) {
-  .blob-btn:hover .blob-btn__blob {
-    transform: translateZ(0) scale(1.4);
-  }
-}
+    .blob-btn__blob:nth-child(3) {
+      left: 56%;
+      transition-delay: 0.16s;
+    }
 
-.blob-btn__text {
-  position: relative;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  pointer-events: none;
-}
+    .blob-btn__blob:nth-child(4) {
+      left: 84%;
+      transition-delay: 0.24s;
+    }
 
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--bdr2);
-  color: var(--fg);
-  font-size: 15px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  padding: 13px 26px;
-  border-radius: 9999px;
-  backdrop-filter: blur(10px);
-  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
-}
-.btn-secondary:hover {
-  border-color: var(--bdr3);
-  background: rgba(255, 255, 255, 0.09);
-  transform: translateY(-2px);
-}
-.btn-secondary svg { width: 17px; height: 17px; }
+    .blob-btn:hover .blob-btn__blob {
+      transform: translateZ(0) scale(1.7);
+    }
 
-/* -------------------------------------------------------------
+    @supports (filter: url('#goo')) {
+      .blob-btn:hover .blob-btn__blob {
+        transform: translateZ(0) scale(1.4);
+      }
+    }
+
+    .blob-btn__text {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--bdr2);
+      color: var(--fg);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      padding: 13px 26px;
+      border-radius: 9999px;
+      backdrop-filter: blur(10px);
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--bdr3);
+      background: rgba(255, 255, 255, 0.09);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    /* -------------------------------------------------------------
    HORIZON STAGE & APP MOCKUP
 ------------------------------------------------------------- */
-.hero-stage {
-  position: relative;
-  width: 100%;
-  max-width: 1200px;
-  margin-top: 54px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 0 20px;
-  z-index: 2;
-}
+    .hero-stage {
+      position: relative;
+      width: 100%;
+      max-width: 1200px;
+      margin-top: 54px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0 20px;
+      z-index: 2;
+    }
 
-/* Animated sweeping horizon beam */
-.horizon-beam {
-  display: none;
-  position: absolute;
-  top: 110px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(900px, 85vw);
-  height: 160px;
-  background: radial-gradient(ellipse 65% 55% at 50% 0%, rgba(245, 158, 11, 0.55) 0%, rgba(251, 191, 36, 0.28) 35%, transparent 70%);
-  filter: blur(28px);
-  pointer-events: none;
-  z-index: 2;
-  animation: beam-sweep 7s ease-in-out infinite alternate;
-}
+    /* Animated sweeping horizon beam */
+    .horizon-beam {
+      display: none;
+      position: absolute;
+      top: 110px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(900px, 85vw);
+      height: 160px;
+      background: radial-gradient(ellipse 65% 55% at 50% 0%, rgba(245, 158, 11, 0.55) 0%, rgba(251, 191, 36, 0.28) 35%, transparent 70%);
+      filter: blur(28px);
+      pointer-events: none;
+      z-index: 2;
+      animation: beam-sweep 7s ease-in-out infinite alternate;
+    }
 
-@keyframes beam-sweep {
-  0% {
-    transform: translateX(-62%) scaleX(0.88);
-    opacity: 0.65;
-  }
-  50% {
-    transform: translateX(-50%) scaleX(1.18);
-    opacity: 1;
-  }
-  100% {
-    transform: translateX(-38%) scaleX(0.88);
-    opacity: 0.65;
-  }
-}
+    @keyframes beam-sweep {
+      0% {
+        transform: translateX(-62%) scaleX(0.88);
+        opacity: 0.65;
+      }
 
-/* Curved spherical horizon dome across screen */
-.horizon-arc {
-  position: absolute;
-  top: 130px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 160%;
-  max-width: 1900px;
-  height: 540px;
-  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-  background: radial-gradient(ellipse 70% 90% at 50% 100%, #242735 0%, #151822 35%, #0c0d14 70%, #000000 100%);
-  border-top: 1.5px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 -25px 90px rgba(245, 158, 11, 0.3), 0 -10px 40px rgba(251, 191, 36, 0.18), inset 0 2px 35px rgba(255, 255, 255, 0.2);
-  pointer-events: none;
-  z-index: 1;
-}
+      50% {
+        transform: translateX(-50%) scaleX(1.18);
+        opacity: 1;
+      }
 
-@keyframes horizon-breathe {
-  0% {
-    box-shadow: 0 -20px 70px rgba(245, 158, 11, 0.22), 0 -8px 30px rgba(255, 255, 255, 0.1), inset 0 2px 24px rgba(255, 255, 255, 0.12);
-    border-top-color: rgba(255, 255, 255, 0.28);
-  }
-  50% {
-    box-shadow: 0 -35px 140px rgba(245, 158, 11, 0.5), 0 -15px 60px rgba(251, 191, 36, 0.35), inset 0 3px 45px rgba(255, 255, 255, 0.28);
-    border-top-color: rgba(251, 191, 36, 0.85);
-  }
-  100% {
-    box-shadow: 0 -20px 70px rgba(245, 158, 11, 0.22), 0 -8px 30px rgba(255, 255, 255, 0.1), inset 0 2px 24px rgba(255, 255, 255, 0.12);
-    border-top-color: rgba(255, 255, 255, 0.28);
-  }
-}
+      100% {
+        transform: translateX(-38%) scaleX(0.88);
+        opacity: 0.65;
+      }
+    }
 
-/* Desktop App Mockup Window resting on horizon */
-.mockup-window {
-  position: relative;
-  z-index: 3;
-  width: 100%;
-  max-width: 1040px;
-  background: #09090d;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.98), 0 0 50px rgba(255, 255, 255, 0.04);
-  transition: box-shadow 0.3s ease;
-}
-.mockup-window:hover {
-  box-shadow: 0 45px 120px -20px rgba(0, 0, 0, 1), 0 0 70px rgba(245, 158, 11, 0.08);
-}
+    /* Curved spherical horizon dome across screen */
+    .horizon-arc {
+      position: absolute;
+      top: 130px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 160%;
+      max-width: 1900px;
+      height: 540px;
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+      background: radial-gradient(ellipse 70% 90% at 50% 100%, #242735 0%, #151822 35%, #0c0d14 70%, #000000 100%);
+      border-top: 1.5px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 -25px 90px rgba(245, 158, 11, 0.3), 0 -10px 40px rgba(251, 191, 36, 0.18), inset 0 2px 35px rgba(255, 255, 255, 0.2);
+      pointer-events: none;
+      z-index: 1;
+    }
 
-@keyframes mockup-float {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-7px); }
-}
+    @keyframes horizon-breathe {
+      0% {
+        box-shadow: 0 -20px 70px rgba(245, 158, 11, 0.22), 0 -8px 30px rgba(255, 255, 255, 0.1), inset 0 2px 24px rgba(255, 255, 255, 0.12);
+        border-top-color: rgba(255, 255, 255, 0.28);
+      }
 
-.mockup-header {
-  height: 38px;
-  background: #111116;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 14px;
-  position: relative;
-  user-select: none;
-}
+      50% {
+        box-shadow: 0 -35px 140px rgba(245, 158, 11, 0.5), 0 -15px 60px rgba(251, 191, 36, 0.35), inset 0 3px 45px rgba(255, 255, 255, 0.28);
+        border-top-color: rgba(251, 191, 36, 0.85);
+      }
 
-.mockup-dots {
-  display: flex;
-  gap: 7px;
-  align-items: center;
-  z-index: 2;
-}
-.mockup-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-.mockup-dot.red { background: #ff5f56; }
-.mockup-dot.yellow { background: #ffbd2e; }
-.mockup-dot.green { background: #27c93f; }
+      100% {
+        box-shadow: 0 -20px 70px rgba(245, 158, 11, 0.22), 0 -8px 30px rgba(255, 255, 255, 0.1), inset 0 2px 24px rgba(255, 255, 255, 0.12);
+        border-top-color: rgba(255, 255, 255, 0.28);
+      }
+    }
 
-.mockup-title {
-  position: absolute; max-width: 60%; overflow: hidden; text-overflow: ellipsis;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--fg3);
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-  pointer-events: none;
-  transition: color 0.2s ease;
-}
-.mockup-viewport {
-  position: relative;
-  width: 100%;
-  background: #09090d;
-  overflow: hidden;
-}
+    /* Desktop App Mockup Window resting on horizon */
+    .mockup-window {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 1040px;
+      background: #09090d;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.98), 0 0 50px rgba(255, 255, 255, 0.04);
+      transition: box-shadow 0.3s ease;
+    }
 
-.mockup-track {
-  display: flex;
-  width: 100%;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-  transform: translateX(0%);
-}
+    .mockup-window:hover {
+      box-shadow: 0 45px 120px -20px rgba(0, 0, 0, 1), 0 0 70px rgba(245, 158, 11, 0.08);
+    }
 
-.mockup-slide {
-  flex: 0 0 100%;
-  width: 100%;
-  min-width: 100%;
-  line-height: 0;
-}
+    @keyframes mockup-float {
 
-.mockup-img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
+      0%,
+      100% {
+        transform: translateY(0);
+      }
 
-/* Side navigation arrows on image */
-.mockup-arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(14, 14, 18, 0.62);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  color: rgba(255, 255, 255, 0.72);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  z-index: 5;
-  transition: opacity 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-  opacity: 0.35;
-}
-.mockup-window:hover .mockup-arrow {
-  opacity: 0.85;
-}
-.mockup-arrow:hover {
-  opacity: 1 !important;
-  background: rgba(32, 32, 40, 0.88);
-  border-color: rgba(255, 255, 255, 0.24);
-  color: #ffffff;
-  box-shadow: none;
-  transform: translateY(-50%);
-}
-.mockup-arrow:active {
-  transform: translateY(-50%) scale(0.92);
-}
-.mockup-arrow.prev { left: 12px; }
-.mockup-arrow.next { right: 12px; }
-.mockup-arrow svg {
-  width: 14px;
-  height: 14px;
-}
+      50% {
+        transform: translateY(-7px);
+      }
+    }
 
-@media (max-width: 640px) {
-  .mockup-arrow {
-    width: 28px;
-    height: 28px;
-    opacity: 0.75;
-  }
-  .mockup-arrow.prev { left: 8px; }
-  .mockup-arrow.next { right: 8px; }
-  .mockup-arrow svg { width: 12px; height: 12px; }
-}
+    .mockup-header {
+      height: 38px;
+      background: #111116;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      position: relative;
+      user-select: none;
+    }
 
-/* -------------------------------------------------------------
+    .mockup-dots {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .mockup-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .mockup-dot.red {
+      background: #ff5f56;
+    }
+
+    .mockup-dot.yellow {
+      background: #ffbd2e;
+    }
+
+    .mockup-dot.green {
+      background: #27c93f;
+    }
+
+    .mockup-title {
+      position: absolute;
+      max-width: 60%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--fg3);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      pointer-events: none;
+      transition: color 0.2s ease;
+    }
+
+    .mockup-viewport {
+      position: relative;
+      width: 100%;
+      background: #09090d;
+      overflow: hidden;
+    }
+
+    .mockup-track {
+      display: flex;
+      width: 100%;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+      transform: translateX(0%);
+    }
+
+    .mockup-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      min-width: 100%;
+      line-height: 0;
+    }
+
+    .mockup-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Side navigation arrows on image */
+    .mockup-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(14, 14, 18, 0.62);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: rgba(255, 255, 255, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 5;
+      transition: opacity 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      opacity: 0.35;
+    }
+
+    .mockup-window:hover .mockup-arrow {
+      opacity: 0.85;
+    }
+
+    .mockup-arrow:hover {
+      opacity: 1 !important;
+      background: rgba(32, 32, 40, 0.88);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      box-shadow: none;
+      transform: translateY(-50%);
+    }
+
+    .mockup-arrow:active {
+      transform: translateY(-50%) scale(0.92);
+    }
+
+    .mockup-arrow.prev {
+      left: 12px;
+    }
+
+    .mockup-arrow.next {
+      right: 12px;
+    }
+
+    .mockup-arrow svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .mockup-arrow {
+        width: 28px;
+        height: 28px;
+        opacity: 0.75;
+      }
+
+      .mockup-arrow.prev {
+        left: 8px;
+      }
+
+      .mockup-arrow.next {
+        right: 8px;
+      }
+
+      .mockup-arrow svg {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    /* -------------------------------------------------------------
    SECTIONS GENERAL
 ------------------------------------------------------------- */
-.section {
-  padding: clamp(80px, 11vw, 130px) clamp(20px, 5%, 48px);
-  position: relative;
-  background: var(--bg);
-}
-.section-inner { max-width: var(--max); margin: 0 auto; }
-.divider { border: none; border-top: 1px solid var(--bdr); margin: 0; }
+    .section {
+      padding: clamp(80px, 11vw, 130px) clamp(20px, 5%, 48px);
+      position: relative;
+      background: var(--bg);
+    }
 
-.s-label {
-  font-size: 14px; font-weight: 600;
-  letter-spacing: 0.01em; color: var(--accent);
-  display: block; margin-bottom: 14px;
-}
-.s-head {
-  font-family: var(--sans);
-  font-size: clamp(32px, 5vw, 54px); font-weight: 600;
-  color: var(--fg); line-height: 1.12; letter-spacing: -0.035em;
-  margin-bottom: 16px;
-}
-.s-sub {
-  font-size: 16px; color: var(--fg2); max-width: 580px;
-  line-height: 1.7; letter-spacing: -0.01em;
-}
+    .section-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
 
-/* Scroll reveal animations */
-.js .reveal {
-  opacity: 0; transform: translateY(24px);
-  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.js .reveal.d1 { transition-delay: 0.08s; }
-.js .reveal.d2 { transition-delay: 0.16s; }
-.js .reveal.d3 { transition-delay: 0.24s; }
-.js .reveal.d4 { transition-delay: 0.32s; }
-.js .reveal.visible { opacity: 1; transform: none; }
+    .divider {
+      border: none;
+      border-top: 1px solid var(--bdr);
+      margin: 0;
+    }
 
-/* -------------------------------------------------------------
+    .s-label {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .s-head {
+      font-family: var(--sans);
+      font-size: clamp(32px, 5vw, 54px);
+      font-weight: 600;
+      color: var(--fg);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      margin-bottom: 16px;
+    }
+
+    .s-sub {
+      font-size: 16px;
+      color: var(--fg2);
+      max-width: 580px;
+      line-height: 1.7;
+      letter-spacing: -0.01em;
+    }
+
+    /* Scroll reveal animations */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .js .reveal.d1 {
+      transition-delay: 0.08s;
+    }
+
+    .js .reveal.d2 {
+      transition-delay: 0.16s;
+    }
+
+    .js .reveal.d3 {
+      transition-delay: 0.24s;
+    }
+
+    .js .reveal.d4 {
+      transition-delay: 0.32s;
+    }
+
+    .js .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* -------------------------------------------------------------
    FEATURES SECTION
 ------------------------------------------------------------- */
-.features-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-top: 54px;
-}
-.feat-card {
-  background: var(--bg2);
-  border: 1px solid var(--bdr);
-  border-radius: var(--r-lg);
-  padding: 32px 26px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  position: relative;
-  overflow: hidden;
-  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
-}
-.feat-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-.feat-card:hover {
-  background: var(--bg3);
-  border-color: var(--bdr2);
-  transform: translateY(-2px);
-}
-.feat-card:hover::before { opacity: 1; }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 54px;
+    }
 
-.feat-icon-wrap {
-  width: 44px; height: 44px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--bdr);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--fg);
-  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
-}
-.feat-card:hover .feat-icon-wrap {
-  background: rgba(245, 158, 11, 0.12);
-  color: var(--accent);
-  border-color: rgba(245, 158, 11, 0.35);
-}
-.feat-icon-wrap svg { width: 20px; height: 20px; }
+    .feat-card {
+      background: var(--bg2);
+      border: 1px solid var(--bdr);
+      border-radius: var(--r-lg);
+      padding: 32px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+    }
 
-.feat-title {
-  font-size: 19px; font-weight: 600;
-  color: var(--fg); letter-spacing: -0.02em; line-height: 1.25;
-}
-.feat-desc {
-  font-size: 14px; color: var(--fg2); line-height: 1.7;
-}
+    .feat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
 
-/* -------------------------------------------------------------
+    .feat-card:hover {
+      background: var(--bg3);
+      border-color: var(--bdr2);
+      transform: translateY(-2px);
+    }
+
+    .feat-card:hover::before {
+      opacity: 1;
+    }
+
+    .feat-icon-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--bdr);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--fg);
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .feat-card:hover .feat-icon-wrap {
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--accent);
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .feat-icon-wrap svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .feat-title {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .feat-desc {
+      font-size: 14px;
+      color: var(--fg2);
+      line-height: 1.7;
+    }
+
+    /* -------------------------------------------------------------
    DOWNLOAD SECTION
 ------------------------------------------------------------- */
-.version-chip {
-  display: inline-flex; align-items: center; gap: 8px;
-  margin-top: 28px; margin-bottom: 24px;
-  font-size: 12px; font-weight: 500; color: var(--fg2);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--bdr);
-  border-radius: 9999px; padding: 5px 14px;
-}
-.version-chip svg { width: 12px; height: 12px; color: var(--accent); }
+    .version-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      margin-bottom: 24px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--fg2);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--bdr);
+      border-radius: 9999px;
+      padding: 5px 14px;
+    }
 
-.dl-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
-  margin-top: 36px;
-}
-.dl-card {
-  border: 1px solid var(--bdr);
-  border-radius: var(--r-xl);
-  background: var(--bg2);
-  padding: 32px 28px;
-  display: flex; flex-direction: column;
-  transition: border-color 0.25s ease, background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-  position: relative; overflow: hidden;
-}
-.dl-card::before {
-  content: '';
-  position: absolute; top: 0; left: 0; right: 0; height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
-  opacity: 0.6;
-}
-.dl-card:hover {
-  border-color: var(--bdr2);
-  background: var(--bg3);
-  transform: translateY(-3px);
-  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.9);
-}
-.dl-card.is-active-os {
-  border-color: var(--accent);
-  box-shadow: 0 0 35px -10px var(--accent-glow);
-}
+    .version-chip svg {
+      width: 12px;
+      height: 12px;
+      color: var(--accent);
+    }
 
-.dl-card-header {
-  display: flex; align-items: center; justify-content: space-between;
-  margin-bottom: 24px;
-}
-.dl-card-title-group {
-  display: flex; align-items: center; gap: 12px;
-}
-.dl-card-title {
-  font-size: 21px; font-weight: 600; color: var(--fg); letter-spacing: -0.02em;
-}
-.dl-badge-sys {
-  font-size: 11px; font-weight: 600;
-  color: var(--accent); background: rgba(245, 158, 11, 0.12);
-  border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 9999px;
-  padding: 4px 11px;
-}
+    .dl-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 36px;
+    }
 
-.dl-btn-stack {
-  display: flex; flex-direction: column; gap: 9px;
-  margin-bottom: 24px;
-}
-.dl-btn {
-  display: flex; align-items: center; justify-content: center;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--bdr);
-  border-radius: var(--r-sm);
-  color: var(--fg);
-  font-size: 13px; font-weight: 500;
-  padding: 13px 16px;
-  text-decoration: none; text-align: center;
-  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
-}
-.dl-btn:hover {
-  background: rgba(255, 255, 255, 0.09);
-  border-color: var(--bdr2);
-  color: #ffffff;
-  transform: translateY(-1px);
-}
+    .dl-card {
+      border: 1px solid var(--bdr);
+      border-radius: var(--r-xl);
+      background: var(--bg2);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
 
-.dl-card-desc {
-  font-size: 12px; color: var(--fg3); line-height: 1.7; margin-top: auto;
-}
-.dl-card-desc code {
-  background: var(--bg4); border: 1px solid var(--bdr);
-  border-radius: 4px; padding: 2px 6px; font-size: 11px; color: var(--fg2);
-}
+    .dl-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+      opacity: 0.6;
+    }
 
-/* -------------------------------------------------------------
+    .dl-card:hover {
+      border-color: var(--bdr2);
+      background: var(--bg3);
+      transform: translateY(-3px);
+      box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.9);
+    }
+
+    .dl-card.is-active-os {
+      border-color: var(--accent);
+      box-shadow: 0 0 35px -10px var(--accent-glow);
+    }
+
+    .dl-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .dl-card-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .dl-card-title {
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+    }
+
+    .dl-badge-sys {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 9999px;
+      padding: 4px 11px;
+    }
+
+    .dl-btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 24px;
+    }
+
+    .dl-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--bdr);
+      border-radius: var(--r-sm);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 13px 16px;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .dl-btn:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--bdr2);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .dl-card-desc {
+      font-size: 12px;
+      color: var(--fg3);
+      line-height: 1.7;
+      margin-top: auto;
+    }
+
+    .dl-card-desc code {
+      background: var(--bg4);
+      border: 1px solid var(--bdr);
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 11px;
+      color: var(--fg2);
+    }
+
+    /* -------------------------------------------------------------
    COMMUNITY SECTION
 ------------------------------------------------------------- */
-.community-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 48px;
-}
-.comm-card {
-  border: 1px solid var(--bdr);
-  border-radius: var(--r-xl);
-  background: var(--bg2);
-  padding: 36px 32px;
-  display: flex; flex-direction: column; gap: 16px;
-  transition: border-color 0.25s ease, background 0.25s ease, transform 0.2s ease;
-}
-.comm-card:hover {
-  border-color: var(--bdr2);
-  background: var(--bg3);
-  transform: translateY(-2px);
-}
-.comm-icon {
-  width: 48px; height: 48px; border-radius: 12px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--bdr);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--fg);
-}
-.comm-icon svg { width: 24px; height: 24px; }
-.comm-title {
-  font-size: 21px; font-weight: 600; color: var(--fg); letter-spacing: -0.02em;
-}
-.comm-desc {
-  font-size: 14px; color: var(--fg2); line-height: 1.75; flex: 1;
-}
-.comm-btn {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 11px 20px; border-radius: 8px;
-  font-size: 13px; font-weight: 600;
-  border: 1px solid var(--bdr);
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--fg);
-  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-  text-decoration: none; align-self: flex-start;
-}
-.comm-btn:hover {
-  background: rgba(255, 255, 255, 0.09);
-  border-color: var(--bdr2);
-}
-.comm-btn svg { width: 14px; height: 14px; }
+    .community-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 48px;
+    }
 
-/* -------------------------------------------------------------
+    .comm-card {
+      border: 1px solid var(--bdr);
+      border-radius: var(--r-xl);
+      background: var(--bg2);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.2s ease;
+    }
+
+    .comm-card:hover {
+      border-color: var(--bdr2);
+      background: var(--bg3);
+      transform: translateY(-2px);
+    }
+
+    .comm-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--bdr);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--fg);
+    }
+
+    .comm-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .comm-title {
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+    }
+
+    .comm-desc {
+      font-size: 14px;
+      color: var(--fg2);
+      line-height: 1.75;
+      flex: 1;
+    }
+
+    .comm-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--bdr);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--fg);
+      transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      text-decoration: none;
+      align-self: flex-start;
+    }
+
+    .comm-btn:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--bdr2);
+    }
+
+    .comm-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* -------------------------------------------------------------
    FOOTER
 ------------------------------------------------------------- */
-footer {
-  padding: 80px clamp(20px, 5%, 48px) 36px;
-  border-top: 1px solid var(--bdr);
-  background: #020204;
-}
-.footer-inner {
-  max-width: var(--max); margin: 0 auto;
-}
-.footer-top {
-  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr;
-  gap: 48px; padding-bottom: 56px;
-}
-.footer-brand-col { display: flex; flex-direction: column; gap: 16px; }
-.footer-brand {
-  display: flex; align-items: center; gap: 10px;
-  font-size: 17px; font-weight: 600;
-  color: var(--fg); letter-spacing: -0.02em;
-}
-.footer-tagline {
-  font-size: 13px; color: var(--fg3); line-height: 1.7;
-  max-width: 260px;
-}
-.footer-social { display: flex; gap: 10px; margin-top: 6px; }
-.footer-social a {
-  width: 36px; height: 36px; border-radius: 8px;
-  border: 1px solid var(--bdr); background: rgba(255, 255, 255, 0.03);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--fg3); transition: color 0.2s, border-color 0.2s, background 0.2s;
-}
-.footer-social a:hover { color: var(--fg); border-color: var(--bdr2); background: rgba(255, 255, 255, 0.08); }
-.footer-social svg { width: 15px; height: 15px; }
+    footer {
+      padding: 80px clamp(20px, 5%, 48px) 36px;
+      border-top: 1px solid var(--bdr);
+      background: #020204;
+    }
 
-.footer-col { display: flex; flex-direction: column; gap: 8px; }
-.footer-col-label {
-  font-size: 12px; font-weight: 600;
-  letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg2);
-  margin-bottom: 8px;
-}
-.footer-col a {
-  font-size: 13px; color: var(--fg3);
-  padding: 4px 0;
-  transition: color 0.2s ease;
-}
-.footer-col a:hover { color: var(--fg); }
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
 
-.footer-bottom {
-  border-top: 1px solid var(--bdr);
-  padding-top: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-.footer-copy {
-  font-size: 12px;
-  color: var(--fg4);
-  letter-spacing: -0.01em;
-  text-align: center;
-}
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 56px;
+    }
 
-/* Back to top button */
-#back-top {
-  position: fixed; bottom: 24px; right: 24px;
-  width: 40px; height: 40px; border-radius: 9999px;
-  background: rgba(18, 18, 24, 0.85);
-  border: 1px solid var(--bdr2);
-  color: var(--fg2);
-  display: flex; align-items: center; justify-content: center;
-  opacity: 0; pointer-events: none; z-index: 998;
-  backdrop-filter: blur(8px);
-  transition: opacity 0.3s, color 0.2s, border-color 0.2s;
-}
-#back-top.show { opacity: 1; pointer-events: all; }
-#back-top:hover { color: var(--fg); border-color: var(--bdr3); }
-#back-top svg { width: 16px; height: 16px; }
+    .footer-brand-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
 
-/* FAQ */
-.faq-list { max-width: 780px; margin-top: 44px; border-top: 1px solid var(--bdr); }
-.faq-list details { border-bottom: 1px solid var(--bdr); }
-.faq-list summary {
-  list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px;
-  align-items: center; padding: 22px 4px; font-size: 17px; font-weight: 500; letter-spacing: -0.01em;
-}
-.faq-list summary::-webkit-details-marker { display: none; }
-.faq-list summary::after { content: '+'; font-size: 22px; color: var(--fg3); transition: transform 0.2s ease; flex-shrink: 0; }
-.faq-list details[open] summary::after { transform: rotate(45deg); color: var(--accent); }
-.faq-list details.closing summary::after { transform: none; color: var(--fg3); }
-.faq-list p { padding: 0 4px 24px; color: var(--fg2); font-size: 15px; line-height: 1.75; max-width: 680px; }
-.faq-list a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-.faq-list code { background: var(--bg4); border: 1px solid var(--bdr); border-radius: 4px; padding: 2px 6px; font-size: 12px; word-break: break-all; }
-.mobile-note { display: none; margin-top: 28px; padding: 14px 18px; border: 1px solid var(--bdr2); border-radius: var(--r); background: var(--bg2); color: var(--fg2); font-size: 14px; }
-.mobile-note.show { display: block; }
-.dl-card-desc code { word-break: break-all; }
-#back-top { bottom: max(24px, env(safe-area-inset-bottom)); }
-@media (hover: none) { .feat-card:hover, .dl-card:hover, .comm-card:hover { transform: none; } }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+    }
 
-/* -------------------------------------------------------------
+    .footer-tagline {
+      font-size: 13px;
+      color: var(--fg3);
+      line-height: 1.7;
+      max-width: 260px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--bdr);
+      background: rgba(255, 255, 255, 0.03);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--fg3);
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+
+    .footer-social a:hover {
+      color: var(--fg);
+      border-color: var(--bdr2);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-social svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--fg2);
+      margin-bottom: 8px;
+    }
+
+    .footer-col a {
+      font-size: 13px;
+      color: var(--fg3);
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .footer-col a:hover {
+      color: var(--fg);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--bdr);
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: var(--fg4);
+      letter-spacing: -0.01em;
+      text-align: center;
+    }
+
+    /* Back to top button */
+    #back-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 40px;
+      height: 40px;
+      border-radius: 9999px;
+      background: rgba(18, 18, 24, 0.85);
+      border: 1px solid var(--bdr2);
+      color: var(--fg2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 998;
+      backdrop-filter: blur(8px);
+      transition: opacity 0.3s, color 0.2s, border-color 0.2s;
+    }
+
+    #back-top.show {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    #back-top:hover {
+      color: var(--fg);
+      border-color: var(--bdr3);
+    }
+
+    #back-top svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin-top: 44px;
+      border-top: 1px solid var(--bdr);
+    }
+
+    .faq-list details {
+      border-bottom: 1px solid var(--bdr);
+    }
+
+    .faq-list summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      padding: 22px 4px;
+      font-size: 17px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+
+    .faq-list summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-list summary::after {
+      content: '+';
+      font-size: 22px;
+      color: var(--fg3);
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-list details[open] summary::after {
+      transform: rotate(45deg);
+      color: var(--accent);
+    }
+
+    .faq-list details.closing summary::after {
+      transform: none;
+      color: var(--fg3);
+    }
+
+    .faq-list p {
+      padding: 0 4px 24px;
+      color: var(--fg2);
+      font-size: 15px;
+      line-height: 1.75;
+      max-width: 680px;
+    }
+
+    .faq-list a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .faq-list code {
+      background: var(--bg4);
+      border: 1px solid var(--bdr);
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 12px;
+      word-break: break-all;
+    }
+
+    .mobile-note {
+      display: none;
+      margin-top: 28px;
+      padding: 14px 18px;
+      border: 1px solid var(--bdr2);
+      border-radius: var(--r);
+      background: var(--bg2);
+      color: var(--fg2);
+      font-size: 14px;
+    }
+
+    .mobile-note.show {
+      display: block;
+    }
+
+    .dl-card-desc code {
+      word-break: break-all;
+    }
+
+    #back-top {
+      bottom: max(24px, env(safe-area-inset-bottom));
+    }
+
+    @media (hover: none) {
+
+      .feat-card:hover,
+      .dl-card:hover,
+      .comm-card:hover {
+        transform: none;
+      }
+    }
+
+    /* -------------------------------------------------------------
    RESPONSIVE STYLES
 ------------------------------------------------------------- */
-@media (max-width: 960px) {
-  :root { --nav-h: 76px; }
-  .nav-inner { display: flex; justify-content: space-between; height: 56px; padding: 0 8px 0 14px; }
-  .nav-links { display: none; }
-  .ham { display: flex; }
-  .features-grid { grid-template-columns: 1fr 1fr; }
-  .dl-grid { grid-template-columns: 1fr; }
-  .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
-  .horizon-arc { width: 180%; height: 380px; }
-}
+    @media (max-width: 960px) {
+      :root {
+        --nav-h: 76px;
+      }
 
-@media (max-width: 680px) {
-  .hero {
-    padding-top: calc(var(--nav-h) + 40px);
-    padding-bottom: 40px;
-  }
-  .hero-title { font-size: clamp(42px, 11vw, 58px); }
-  .hero-desc { font-size: 15px; }
-  .hero-ctas { flex-direction: column; width: 100%; }
-  .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
-  nav { padding-left: 10px; padding-right: 10px; }
-  .nav-inner { height: 52px; padding: 0 6px 0 12px; }
-  .nav-logo { width: 26px; height: 26px; }
-  .dl-nav-btn { display: none; }
-  .gh-btn .gh-text { display: none; }
-  .gh-btn { height: 38px; padding: 0 12px; }
-  .gh-star-wrap { margin-left: 0; padding-left: 10px; }
-  .ham { width: 38px; height: 38px; }
-  .features-grid { grid-template-columns: 1fr; gap: 12px; }
-  .community-grid { grid-template-columns: 1fr; }
-  .footer-top { grid-template-columns: 1fr; gap: 32px; }
-  .footer-bottom { justify-content: center; text-align: center; }
-  .horizon-arc { width: 220%; height: 280px; top: 110px; }
-  .glow-orb { animation: none; filter: blur(36px); }
-  .glow-orb-2 { display: none; }
-  .hero-stage { padding: 0 8px; margin-top: 40px; }
-  .mockup-header { height: 32px; }
-  .feat-card { padding: 26px 22px; }
-  .dl-card, .comm-card { padding: 26px 22px; }
-  .faq-list summary { font-size: 16px; }
-  .section { padding-top: 72px; padding-bottom: 72px; }
-}
-@media (max-width: 380px) {
-  .gh-btn svg.gh-icon { display: none; }
-  .gh-star-wrap { border-left: 0; padding-left: 0; }
-  .nav-brand { font-size: 15px; }
-}
-</style>
+      .nav-inner {
+        display: flex;
+        justify-content: space-between;
+        height: 56px;
+        padding: 0 8px 0 14px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .ham {
+        display: flex;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .dl-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+      }
+
+      .horizon-arc {
+        width: 180%;
+        height: 380px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero {
+        padding-top: calc(var(--nav-h) + 40px);
+        padding-bottom: 40px;
+      }
+
+      .hero-title {
+        font-size: clamp(42px, 11vw, 58px);
+      }
+
+      .hero-desc {
+        font-size: 15px;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+
+      nav {
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+
+      .nav-inner {
+        height: 52px;
+        padding: 0 6px 0 12px;
+      }
+
+      .nav-logo {
+        width: 26px;
+        height: 26px;
+      }
+
+      .dl-nav-btn {
+        display: none;
+      }
+
+      .gh-btn .gh-text {
+        display: none;
+      }
+
+      .gh-btn {
+        height: 38px;
+        padding: 0 12px;
+      }
+
+      .gh-star-wrap {
+        margin-left: 0;
+        padding-left: 10px;
+      }
+
+      .ham {
+        width: 38px;
+        height: 38px;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .community-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .footer-bottom {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .horizon-arc {
+        width: 220%;
+        height: 280px;
+        top: 110px;
+      }
+
+      .glow-orb {
+        animation: none;
+        filter: blur(36px);
+      }
+
+      .glow-orb-2 {
+        display: none;
+      }
+
+      .hero-stage {
+        padding: 0 8px;
+        margin-top: 40px;
+      }
+
+      .mockup-header {
+        height: 32px;
+      }
+
+      .feat-card {
+        padding: 26px 22px;
+      }
+
+      .dl-card,
+      .comm-card {
+        padding: 26px 22px;
+      }
+
+      .faq-list summary {
+        font-size: 16px;
+      }
+
+      .section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .gh-btn svg.gh-icon {
+        display: none;
+      }
+
+      .gh-star-wrap {
+        border-left: 0;
+        padding-left: 0;
+      }
+
+      .nav-brand {
+        font-size: 15px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<div id="progress-bar"></div>
+  <div id="progress-bar"></div>
 
-<!-- SVG Filter for Gooey Blob Button Effect -->
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="position: absolute; width: 0; height: 0; pointer-events: none; opacity: 0; overflow: hidden;" aria-hidden="true">
-  <defs>
-    <filter id="goo">
-      <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="10"></feGaussianBlur>
-      <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 21 -7" result="goo"></feColorMatrix>
-      <feBlend in2="goo" in="SourceGraphic" result="mix"></feBlend>
-    </filter>
-  </defs>
-</svg>
+  <!-- SVG Filter for Gooey Blob Button Effect -->
+  <svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+    style="position: absolute; width: 0; height: 0; pointer-events: none; opacity: 0; overflow: hidden;"
+    aria-hidden="true">
+    <defs>
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="10"></feGaussianBlur>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 21 -7" result="goo">
+        </feColorMatrix>
+        <feBlend in2="goo" in="SourceGraphic" result="mix"></feBlend>
+      </filter>
+    </defs>
+  </svg>
 
-<!-- Transparent Blurry Navbar -->
-<nav id="nav">
-  <div class="nav-inner">
-    <a href="#" class="nav-brand">
-      <img src="veluna_icon.png" alt="Veluna" class="nav-logo" width="28" height="28">
-      veluna
-    </a>
-
-    <div class="nav-links">
-      <a href="#features" class="nav-link">Features</a>
-      <a href="#download" class="nav-link">Download</a>
-      <a href="#faq" class="nav-link">FAQ</a>
-      <a href="#community" class="nav-link">Community</a>
-    </div>
-
-    <div class="nav-actions">
-      <a href="https://github.com/velunahq/veluna" class="gh-btn" target="_blank" rel="noopener" aria-label="GitHub Repository">
-        <svg viewBox="0 0 24 24" fill="currentColor" class="gh-icon"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
-        <span class="gh-text">GitHub</span>
-        <span class="gh-star-wrap">
-          <svg viewBox="0 0 24 24" fill="currentColor" class="gh-star-icon"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <span id="gh-star-count">62</span>
-        </span>
+  <!-- Transparent Blurry Navbar -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">
+        <img src="veluna_icon.png" alt="Veluna" class="nav-logo" width="28" height="28">
+        veluna
       </a>
-      <a href="#download" class="dl-nav-btn blob-btn">
-        <span class="blob-btn__text">
-          <span>Download</span>
-        </span>
-        <span class="blob-btn__inner" aria-hidden="true">
-          <span class="blob-btn__blobs">
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
+
+      <div class="nav-links">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#download" class="nav-link">Download</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#community" class="nav-link">Community</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://github.com/velunahq/veluna" class="gh-btn" target="_blank" rel="noopener"
+          aria-label="GitHub Repository">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="gh-icon">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z" />
+          </svg>
+          <span class="gh-text">GitHub</span>
+          <span class="gh-star-wrap">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="gh-star-icon">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <span id="gh-star-count">62</span>
           </span>
-        </span>
-      </a>
-      <button class="ham" id="ham" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span></span><span></span><span></span>
+        </a>
+        <a href="#download" class="dl-nav-btn blob-btn">
+          <span class="blob-btn__text">
+            <span>Download</span>
+          </span>
+          <span class="blob-btn__inner" aria-hidden="true">
+            <span class="blob-btn__blobs">
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+            </span>
+          </span>
+        </a>
+        <button class="ham" id="ham" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-overlay" id="mobile-overlay" onclick="closeMobile()"></div>
+  <div class="mobile-nav" id="mobile-nav">
+    <div class="mobile-nav-header">
+      <div style="display:flex;align-items:center;gap:10px;"><img src="veluna_icon.png" alt="Veluna" class="nav-logo"
+          width="26" height="26"><span class="mobile-nav-brand">veluna</span></div>
+      <button class="mobile-close" onclick="closeMobile()" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
       </button>
     </div>
-  </div>
-</nav>
-
-<!-- Mobile Navigation Drawer -->
-<div class="mobile-overlay" id="mobile-overlay" onclick="closeMobile()"></div>
-<div class="mobile-nav" id="mobile-nav">
-  <div class="mobile-nav-header">
-    <div style="display:flex;align-items:center;gap:10px;"><img src="veluna_icon.png" alt="Veluna" class="nav-logo" width="26" height="26"><span class="mobile-nav-brand">veluna</span></div>
-    <button class="mobile-close" onclick="closeMobile()" aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-  </div>
-  <a href="#features" onclick="closeMobile()">Features</a>
-  <a href="#download" onclick="closeMobile()">Download</a>
-  <a href="#faq" onclick="closeMobile()">FAQ</a>
-  <a href="#community" onclick="closeMobile()">Community</a>
-  <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener">GitHub</a>
-  <a href="https://discord.gg/u7QXUgPcqr" target="_blank" rel="noopener">Discord</a>
-  <a href="#download" class="m-dl" onclick="closeMobile()">Download Veluna</a>
-</div>
-
-<!-- HERO SECTION -->
-<header class="hero">
-  <div class="hero-bg-glows" aria-hidden="true">
-    <div class="glow-orb glow-orb-1"></div>
-    <div class="glow-orb glow-orb-2"></div>
-    <div class="glow-orb glow-orb-3"></div>
+    <a href="#features" onclick="closeMobile()">Features</a>
+    <a href="#download" onclick="closeMobile()">Download</a>
+    <a href="#faq" onclick="closeMobile()">FAQ</a>
+    <a href="#community" onclick="closeMobile()">Community</a>
+    <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://discord.gg/u7QXUgPcqr" target="_blank" rel="noopener">Discord</a>
+    <a href="#download" class="m-dl" onclick="closeMobile()">Download Veluna</a>
   </div>
 
-  <div class="hero-content">
-    <h1 class="hero-title reveal d1">
-      Your <em>music</em><br><strong>deserves better.</strong>
-    </h1>
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-bg-glows" aria-hidden="true">
+      <div class="glow-orb glow-orb-1"></div>
+      <div class="glow-orb glow-orb-2"></div>
+      <div class="glow-orb glow-orb-3"></div>
+    </div>
 
-    <p class="hero-desc reveal d2">
-      Stream millions of songs with zero ads, download in high fidelity, and own your library. Built natively with Rust for pure speed and total privacy.
-    </p>
+    <div class="hero-content">
+      <h1 class="hero-title reveal d1">
+        Your <em>music</em><br><strong>deserves better.</strong>
+      </h1>
 
-    <div class="hero-ctas reveal d3">
-      <a href="#download" class="btn-primary blob-btn">
-        <span class="blob-btn__text">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>Download for Free</span>
-        </span>
-        <span class="blob-btn__inner" aria-hidden="true">
-          <span class="blob-btn__blobs">
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
-            <span class="blob-btn__blob"></span>
+      <p class="hero-desc reveal d2">
+        Stream millions of songs with zero ads, download in high fidelity, and own your library. Built natively with
+        Rust for pure speed and total privacy.
+      </p>
+
+      <div class="hero-ctas reveal d3">
+        <a href="#download" class="btn-primary blob-btn">
+          <span class="blob-btn__text">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download for Free</span>
           </span>
-        </span>
-      </a>
-      <a href="https://github.com/velunahq/veluna" class="btn-secondary" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
-        Star on GitHub
-      </a>
-    </div>
-
-    <div class="hero-proof reveal d4">
-      <div class="hero-proof-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <span><strong>2,000+</strong> downloads</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Stage with Spherical Horizon and App Mockup -->
-  <div class="hero-stage reveal d4">
-    <div class="horizon-beam"></div>
-    <div class="horizon-arc"></div>
-
-    <div class="mockup-window">
-      <div class="mockup-header">
-        <div class="mockup-dots">
-          <span class="mockup-dot red"></span>
-          <span class="mockup-dot yellow"></span>
-          <span class="mockup-dot green"></span>
-        </div>
-        <div class="mockup-title" id="mockup-title">Veluna · Home</div>
-      </div>
-      <div class="mockup-viewport">
-        <div class="mockup-track" id="mockup-track">
-          <div class="mockup-slide active">
-            <img src="screenshots/ss1.png" alt="Veluna Desktop Music Player Interface - Home View" class="mockup-img" loading="eager" width="1909" height="988">
-          </div>
-          <div class="mockup-slide">
-            <img src="screenshots/ss2.png" alt="Veluna Desktop Music Player Interface - Synced Lyrics View" class="mockup-img" loading="lazy" width="1909" height="988">
-          </div>
-        </div>
-
-        <button type="button" class="mockup-arrow prev" id="mockup-arrow-prev" aria-label="Previous screenshot">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <button type="button" class="mockup-arrow next" id="mockup-arrow-next" aria-label="Next screenshot">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-</header>
-
-<hr class="divider">
-
-<!-- FEATURES SECTION -->
-<section id="features" class="section">
-  <div class="section-inner">
-    <span class="s-label reveal">Features</span>
-    <h2 class="s-head reveal d1">Crafted for Pure Listening</h2>
-    <p class="s-sub reveal d2">Everything you need to enjoy, discover, and own your music library without commercial interference.</p>
-
-    <div class="features-grid">
-      <!-- Feature 1: Streaming & Music Videos -->
-      <div class="feat-card reveal d1">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/></svg>
-        </div>
-        <div class="feat-title">Ad-Free Music Streaming</div>
-        <div class="feat-desc">Search and stream any song or music video instantly from YouTube Music. Zero advertisements, unrestricted high-fidelity audio, and pure extraction via a native Rust backend.</div>
-      </div>
-
-      <!-- Feature 2: High-Speed Downloader -->
-      <div class="feat-card reveal d2">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        </div>
-        <div class="feat-title">High-Speed Downloader</div>
-        <div class="feat-desc">Save any track or playlist directly to your drive in high-bitrate MP3, Opus, or M4A format with bundled ffmpeg. Complete with automatically embedded ID3 tags and high-resolution album art.</div>
-      </div>
-
-      <!-- Feature 3: Synced & Romanized Lyrics -->
-      <div class="feat-card reveal d3">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-        </div>
-        <div class="feat-title">Synced and Romanized Lyrics</div>
-        <div class="feat-desc">Real-time scrolling lyrics synchronized to playback with an immersive full-screen Theater Mode. Includes automated Romanization transliteration for Japanese, Korean, and Chinese tracks.</div>
-      </div>
-
-      <!-- Feature 4: Listen Together -->
-      <div class="feat-card reveal d1">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </div>
-        <div class="feat-title">Listen Together</div>
-        <div class="feat-desc">Host or join real-time synchronized listening sessions with friends. Share queues and enjoy the exact same music in perfect lockstep from anywhere.</div>
-      </div>
-
-      <!-- Feature 5: In-App Track Comments -->
-      <div class="feat-card reveal d2">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </div>
-        <div class="feat-title">In-App Track Comments</div>
-        <div class="feat-desc">Read and explore community discussions directly inside the music player as you listen. Connect with how fellow listeners feel about each track.</div>
-      </div>
-
-      <!-- Feature 6: Tempo and Pitch Controls -->
-      <div class="feat-card reveal d3">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-        </div>
-        <div class="feat-title">Tempo and Pitch Controls</div>
-        <div class="feat-desc">Fine-tune your audio with precision tempo adjustment, real-time pitch shifting, variable playback speeds from 0.5x to 2.0x, sleep timers, and gapless transitions.</div>
-      </div>
-
-      <!-- Feature 7: Playlist Import and Export -->
-      <div class="feat-card reveal d1">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 17 21 12 16 7"/><polyline points="8 7 3 12 8 17"/><line x1="21" y1="12" x2="9" y2="12"/><line x1="3" y1="12" x2="15" y2="12"/></svg>
-        </div>
-        <div class="feat-title">Playlist Import and Export</div>
-        <div class="feat-desc">Effortlessly migrate your library: import Spotify playlists by pasting a public playlist link or an Exportify CSV, or paste any public YouTube playlist URL for automated track matching.</div>
-      </div>
-
-      <!-- Feature 8: Listening Stats and Scrobbling -->
-      <div class="feat-card reveal d2">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-        </div>
-        <div class="feat-title">Listening Stats and Scrobbling</div>
-        <div class="feat-desc">Gain deep insights into your listening habits with interactive charts and time-of-day breakdowns. Integrated dual scrobbling for Last.fm and ListenBrainz, plus Discord Rich Presence.</div>
-      </div>
-
-      <!-- Feature 9: Zero Telemetry & Privacy -->
-      <div class="feat-card reveal d3">
-        <div class="feat-icon-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <div class="feat-title">Zero Telemetry and Privacy</div>
-        <div class="feat-desc">No tracking scripts, no analytics, no cookies, and zero telemetry. Your playlists, history, and listening stats live strictly on your own device in an encrypted local database.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- DOWNLOAD SECTION -->
-<section id="download" class="section">
-  <div class="section-inner">
-    <span class="s-label reveal">Download</span>
-    <h2 class="s-head reveal d1">Available on Windows, macOS and Linux</h2>
-    <p class="s-sub reveal d2">Clean native installers with zero adware, zero bloat, and total privacy. Download and start listening in seconds.</p>
-
-    <div class="reveal d2">
-      <div class="version-chip" id="latest-version-chip">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        v0.1.7 - Latest Release
-      </div>
-    </div>
-
-    <p class="mobile-note" id="mobile-note">Veluna is a desktop app. Open this page on your computer to download it.</p>
-
-    <div class="dl-grid" id="dl-grid">
-      <!-- Linux Card -->
-      <div class="dl-card" id="card-linux">
-        <div class="dl-card-header">
-          <div class="dl-card-title-group">
-            <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px;">
-              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-              <line x1="12" y1="22.08" x2="12" y2="12"/>
-            </svg>
-            <span class="dl-card-title">Linux</span>
-          </div>
-          <span class="dl-badge-sys" id="badge-linux" style="display:none;">Your system</span>
-        </div>
-        <div class="dl-btn-stack">
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-appimage" class="dl-btn">.AppImage, any distro</a>
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-deb" class="dl-btn">.deb, Ubuntu and Debian</a>
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-rpm" class="dl-btn">.rpm, Fedora and RHEL</a>
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-arch" class="dl-btn">.pkg.tar.zst, Arch Linux</a>
-        </div>
-        <div class="dl-card-desc">
-          The AppImage updates automatically. All builds require glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+, Fedora 40+), and rpm requires mpv-libs.
-        </div>
-      </div>
-
-      <!-- Windows Card -->
-      <div class="dl-card" id="card-windows">
-        <div class="dl-card-header">
-          <div class="dl-card-title-group">
-            <svg viewBox="0 0 24 24" fill="var(--accent)" style="width:22px;height:22px;">
-              <path d="M0 3.449L9.75 2.1v9.451H0m10.95-9.6L24 0v11.4H10.95M0 12.6h9.75v9.451L0 20.699M10.95 12.6H24V24l-13.05-1.851"/>
-            </svg>
-            <span class="dl-card-title">Windows</span>
-          </div>
-          <span class="dl-badge-sys" id="badge-windows" style="display:none;">Your system</span>
-        </div>
-        <div class="dl-btn-stack">
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-exe" class="dl-btn">Installer (.exe)</a>
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-msi" class="dl-btn">MSI package (.msi)</a>
-        </div>
-        <div class="dl-card-desc">
-          The installer includes automatic in-app updates. MSI package is a standalone installation.
-        </div>
-      </div>
-
-      <!-- macOS Card -->
-      <div class="dl-card" id="card-macos">
-        <div class="dl-card-header">
-          <div class="dl-card-title-group">
-            <svg viewBox="0 0 24 24" fill="var(--accent)" style="width:22px;height:22px;">
-              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 1.01-2.87-.96.04-2.08.64-2.73 1.4-.56.64-.99 1.7-.93 2.76 1.05.08 2.08-.54 2.65-1.29z"/>
-            </svg>
-            <span class="dl-card-title">macOS</span>
-          </div>
-          <span class="dl-badge-sys" id="badge-macos" style="display:none;">Your system</span>
-        </div>
-        <div class="dl-btn-stack">
-          <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-dmg" class="dl-btn">.dmg, Apple Silicon</a>
-          <a href="https://github.com/velunahq/veluna#building-from-source" id="dl-intel" class="dl-btn">Intel Mac: build from source</a>
-        </div>
-        <div class="dl-card-desc">
-          Supports auto-update. Unsigned community build: first launch requires one Terminal command: <code>xattr -dr com.apple.quarantine /Applications/veluna.app</code>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- FAQ SECTION -->
-<section id="faq" class="section">
-  <div class="section-inner">
-    <span class="s-label reveal">FAQ</span>
-    <h2 class="s-head reveal d1">Common questions</h2>
-    <div class="faq-list reveal d2">
-      <details><summary>Is Veluna really free?</summary><p>Yes. Veluna is open source under the GNU GPL-3.0 license, with no ads, no subscriptions and no paywalls.</p></details>
-      <details><summary>Does Veluna collect any data?</summary><p>No. There are no analytics, cookies or telemetry. Your playlists, history and listening stats stay on your device in an encrypted local database.</p></details>
-      <details><summary>Can I move my Spotify playlists over?</summary><p>Yes. Paste the link of any public Spotify playlist and Veluna imports the songs, or export it as CSV with Exportify and import that file instead.</p></details>
-      <details><summary>Why does Windows say Veluna is unsafe?</summary><p>Windows SmartScreen warns about apps that are new or not widely downloaded yet, and Veluna is a small free project. It is not malware: all the source code is public on GitHub, so anyone can read it or build it themselves. Read the full explanation and the steps to open it in <a href="https://github.com/velunahq/veluna/wiki/Why-does-Windows-flag-Veluna-as-unsafe%3F" target="_blank" rel="noopener">this wiki page</a>.</p></details>
-      <details><summary>Why does macOS block the first launch?</summary><p>The macOS build is an unsigned community build. Run <code>xattr -dr com.apple.quarantine /Applications/veluna.app</code> in Terminal once, then open the app normally.</p></details>
-      <details><summary>Does it run on Intel Macs and older Linux distros?</summary><p>Prebuilt macOS releases target Apple Silicon, so Intel Macs need to build from source. Linux builds need glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p></details>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- COMMUNITY SECTION -->
-<section id="community" class="section">
-  <div class="section-inner">
-    <span class="s-label reveal">Community</span>
-    <h2 class="s-head reveal d1">Join the Discussion</h2>
-    <p class="s-sub reveal d2">Report bugs, suggest new capabilities, or talk music with developers and listeners who care about software freedom.</p>
-
-    <div class="community-grid reveal d3">
-      <div class="comm-card">
-        <div class="comm-icon">
-          <svg viewBox="0 0 127.14 96.36" fill="currentColor"><path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>
-        </div>
-        <div class="comm-title">Discord Server</div>
-        <div class="comm-desc">Connect with the community, participate in feature roadmap discussions, test development builds, and share music playlists.</div>
-        <a href="https://discord.gg/u7QXUgPcqr" class="comm-btn" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          Join Discord
+          <span class="blob-btn__inner" aria-hidden="true">
+            <span class="blob-btn__blobs">
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+              <span class="blob-btn__blob"></span>
+            </span>
+          </span>
+        </a>
+        <a href="https://github.com/velunahq/veluna" class="btn-secondary" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z" />
+          </svg>
+          Star on GitHub
         </a>
       </div>
 
-      <div class="comm-card">
-        <div class="comm-icon">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+      <div class="hero-proof reveal d4">
+        <div class="hero-proof-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span><strong>2,500+</strong> downloads</span>
         </div>
-        <div class="comm-title">GitHub Repository</div>
-        <div class="comm-desc">Found an issue or want to contribute code? Open an issue or pull request. Veluna is fully open-source and welcomes contributions.</div>
-        <a href="https://github.com/velunahq/veluna/issues" class="comm-btn" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          Open an Issue
-        </a>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand-col">
-        <div class="footer-brand">
-          <img src="veluna_icon.png" alt="Veluna" class="nav-logo" width="24" height="24">
-          veluna
+    <!-- Stage with Spherical Horizon and App Mockup -->
+    <div class="hero-stage reveal d4">
+      <div class="horizon-beam"></div>
+      <div class="horizon-arc"></div>
+
+      <div class="mockup-window">
+        <div class="mockup-header">
+          <div class="mockup-dots">
+            <span class="mockup-dot red"></span>
+            <span class="mockup-dot yellow"></span>
+            <span class="mockup-dot green"></span>
+          </div>
+          <div class="mockup-title" id="mockup-title">Veluna · Home</div>
         </div>
-        <div class="footer-tagline">
-          Free, open-source music player for Windows, macOS, and Linux. No ads, no tracking, zero subscriptions.
+        <div class="mockup-viewport">
+          <div class="mockup-track" id="mockup-track">
+            <div class="mockup-slide active">
+              <img src="screenshots/ss1.png" alt="Veluna Desktop Music Player Interface - Home View" class="mockup-img"
+                loading="eager" width="1909" height="988">
+            </div>
+            <div class="mockup-slide">
+              <img src="screenshots/ss2.png" alt="Veluna Desktop Music Player Interface - Synced Lyrics View"
+                class="mockup-img" loading="lazy" width="1909" height="988">
+            </div>
+          </div>
+
+          <button type="button" class="mockup-arrow prev" id="mockup-arrow-prev" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button type="button" class="mockup-arrow next" id="mockup-arrow-next" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
         </div>
-        <div class="footer-social">
-          <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+      </div>
+    </div>
+  </header>
+
+  <hr class="divider">
+
+  <!-- FEATURES SECTION -->
+  <section id="features" class="section">
+    <div class="section-inner">
+      <span class="s-label reveal">Features</span>
+      <h2 class="s-head reveal d1">Crafted for Pure Listening</h2>
+      <p class="s-sub reveal d2">Everything you need to enjoy, discover, and own your music library without commercial
+        interference.</p>
+
+      <div class="features-grid">
+        <!-- Feature 1: Streaming & Music Videos -->
+        <div class="feat-card reveal d1">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="feat-title">Ad-Free Music Streaming</div>
+          <div class="feat-desc">Search and stream any song or music video instantly from YouTube Music. Zero
+            advertisements, unrestricted high-fidelity audio, and pure extraction via a native Rust backend.</div>
+        </div>
+
+        <!-- Feature 2: High-Speed Downloader -->
+        <div class="feat-card reveal d2">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </div>
+          <div class="feat-title">High-Speed Downloader</div>
+          <div class="feat-desc">Save any track or playlist directly to your drive in high-bitrate MP3, Opus, or M4A
+            format with bundled ffmpeg. Complete with automatically embedded ID3 tags and high-resolution album art.
+          </div>
+        </div>
+
+        <!-- Feature 3: Synced & Romanized Lyrics -->
+        <div class="feat-card reveal d3">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="18" cy="16" r="3" />
+            </svg>
+          </div>
+          <div class="feat-title">Synced and Romanized Lyrics</div>
+          <div class="feat-desc">Real-time scrolling lyrics synchronized to playback with an immersive full-screen
+            Theater Mode. Includes automated Romanization transliteration for Japanese, Korean, and Chinese tracks.
+          </div>
+        </div>
+
+        <!-- Feature 4: Listen Together -->
+        <div class="feat-card reveal d1">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <div class="feat-title">Listen Together</div>
+          <div class="feat-desc">Host or join real-time synchronized listening sessions with friends. Share queues and
+            enjoy the exact same music in perfect lockstep from anywhere.</div>
+        </div>
+
+        <!-- Feature 5: In-App Track Comments -->
+        <div class="feat-card reveal d2">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+          <div class="feat-title">In-App Track Comments</div>
+          <div class="feat-desc">Read and explore community discussions directly inside the music player as you listen.
+            Connect with how fellow listeners feel about each track.</div>
+        </div>
+
+        <!-- Feature 6: Tempo and Pitch Controls -->
+        <div class="feat-card reveal d3">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <line x1="4" y1="21" x2="4" y2="14" />
+              <line x1="4" y1="10" x2="4" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12" y2="3" />
+              <line x1="20" y1="21" x2="20" y2="16" />
+              <line x1="20" y1="12" x2="20" y2="3" />
+              <line x1="1" y1="14" x2="7" y2="14" />
+              <line x1="9" y1="8" x2="15" y2="8" />
+              <line x1="17" y1="16" x2="23" y2="16" />
+            </svg>
+          </div>
+          <div class="feat-title">Tempo and Pitch Controls</div>
+          <div class="feat-desc">Fine-tune your audio with precision tempo adjustment, real-time pitch shifting,
+            variable playback speeds from 0.5x to 2.0x, sleep timers, and gapless transitions.</div>
+        </div>
+
+        <!-- Feature 7: Playlist Import and Export -->
+        <div class="feat-card reveal d1">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="16 17 21 12 16 7" />
+              <polyline points="8 7 3 12 8 17" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+              <line x1="3" y1="12" x2="15" y2="12" />
+            </svg>
+          </div>
+          <div class="feat-title">Playlist Import and Export</div>
+          <div class="feat-desc">Effortlessly migrate your library: import Spotify playlists by pasting a public
+            playlist link or an Exportify CSV, or paste any public YouTube playlist URL for automated track matching.
+          </div>
+        </div>
+
+        <!-- Feature 8: Listening Stats and Scrobbling -->
+        <div class="feat-card reveal d2">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+            </svg>
+          </div>
+          <div class="feat-title">Listening Stats and Scrobbling</div>
+          <div class="feat-desc">Gain deep insights into your listening habits with interactive charts and time-of-day
+            breakdowns. Integrated dual scrobbling for Last.fm and ListenBrainz, plus Discord Rich Presence.</div>
+        </div>
+
+        <!-- Feature 9: Zero Telemetry & Privacy -->
+        <div class="feat-card reveal d3">
+          <div class="feat-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <div class="feat-title">Zero Telemetry and Privacy</div>
+          <div class="feat-desc">No tracking scripts, no analytics, no cookies, and zero telemetry. Your playlists,
+            history, and listening stats live strictly on your own device in an encrypted local database.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- DOWNLOAD SECTION -->
+  <section id="download" class="section">
+    <div class="section-inner">
+      <span class="s-label reveal">Download</span>
+      <h2 class="s-head reveal d1">Available on Windows, macOS and Linux</h2>
+      <p class="s-sub reveal d2">Clean native installers with zero adware, zero bloat, and total privacy. Download and
+        start listening in seconds.</p>
+
+      <div class="reveal d2">
+        <div class="version-chip" id="latest-version-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+          v0.1.7 - Latest Release
+        </div>
+      </div>
+
+      <p class="mobile-note" id="mobile-note">Veluna is a desktop app. Open this page on your computer to download it.
+      </p>
+
+      <div class="dl-grid" id="dl-grid">
+        <!-- Linux Card -->
+        <div class="dl-card" id="card-linux">
+          <div class="dl-card-header">
+            <div class="dl-card-title-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" style="width:24px;height:24px;">
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                <line x1="12" y1="22.08" x2="12" y2="12" />
+              </svg>
+              <span class="dl-card-title">Linux</span>
+            </div>
+            <span class="dl-badge-sys" id="badge-linux" style="display:none;">Your system</span>
+          </div>
+          <div class="dl-btn-stack">
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-appimage" class="dl-btn">.AppImage, any
+              distro</a>
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-deb" class="dl-btn">.deb, Ubuntu and
+              Debian</a>
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-rpm" class="dl-btn">.rpm, Fedora and
+              RHEL</a>
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-arch" class="dl-btn">.pkg.tar.zst, Arch
+              Linux</a>
+          </div>
+          <div class="dl-card-desc">
+            The AppImage updates automatically. All builds require glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+,
+            Fedora 40+), and rpm requires mpv-libs.
+          </div>
+        </div>
+
+        <!-- Windows Card -->
+        <div class="dl-card" id="card-windows">
+          <div class="dl-card-header">
+            <div class="dl-card-title-group">
+              <svg viewBox="0 0 24 24" fill="var(--accent)" style="width:22px;height:22px;">
+                <path
+                  d="M0 3.449L9.75 2.1v9.451H0m10.95-9.6L24 0v11.4H10.95M0 12.6h9.75v9.451L0 20.699M10.95 12.6H24V24l-13.05-1.851" />
+              </svg>
+              <span class="dl-card-title">Windows</span>
+            </div>
+            <span class="dl-badge-sys" id="badge-windows" style="display:none;">Your system</span>
+          </div>
+          <div class="dl-btn-stack">
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-exe" class="dl-btn">Installer (.exe)</a>
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-msi" class="dl-btn">MSI package
+              (.msi)</a>
+          </div>
+          <div class="dl-card-desc">
+            The installer includes automatic in-app updates. MSI package is a standalone installation.
+          </div>
+        </div>
+
+        <!-- macOS Card -->
+        <div class="dl-card" id="card-macos">
+          <div class="dl-card-header">
+            <div class="dl-card-title-group">
+              <svg viewBox="0 0 24 24" fill="var(--accent)" style="width:22px;height:22px;">
+                <path
+                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 1.01-2.87-.96.04-2.08.64-2.73 1.4-.56.64-.99 1.7-.93 2.76 1.05.08 2.08-.54 2.65-1.29z" />
+              </svg>
+              <span class="dl-card-title">macOS</span>
+            </div>
+            <span class="dl-badge-sys" id="badge-macos" style="display:none;">Your system</span>
+          </div>
+          <div class="dl-btn-stack">
+            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-dmg" class="dl-btn">.dmg, Apple
+              Silicon</a>
+            <a href="https://github.com/velunahq/veluna#building-from-source" id="dl-intel" class="dl-btn">Intel Mac:
+              build from source</a>
+          </div>
+          <div class="dl-card-desc">
+            Supports auto-update. Unsigned community build: first launch requires one Terminal command: <code>xattr -dr
+              com.apple.quarantine /Applications/veluna.app</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section">
+    <div class="section-inner">
+      <span class="s-label reveal">FAQ</span>
+      <h2 class="s-head reveal d1">Common questions</h2>
+      <div class="faq-list reveal d2">
+        <details>
+          <summary>Is Veluna really free?</summary>
+          <p>Yes. Veluna is open source under the GNU GPL-3.0 license, with no ads, no subscriptions and no paywalls.
+          </p>
+        </details>
+        <details>
+          <summary>Does Veluna collect any data?</summary>
+          <p>No. There are no analytics, cookies or telemetry. Your playlists, history and listening stats stay on your
+            device in an encrypted local database.</p>
+        </details>
+        <details>
+          <summary>Can I move my Spotify playlists over?</summary>
+          <p>Yes. Paste the link of any public Spotify playlist and Veluna imports the songs, or export it as CSV with
+            Exportify and import that file instead.</p>
+        </details>
+        <details>
+          <summary>Why does Windows say Veluna is unsafe?</summary>
+          <p>Windows SmartScreen warns about apps that are new or not widely downloaded yet, and Veluna is a small free
+            project. It is not malware: all the source code is public on GitHub, so anyone can read it or build it
+            themselves. Read the full explanation and the steps to open it in <a
+              href="https://github.com/velunahq/veluna/wiki/Why-does-Windows-flag-Veluna-as-unsafe%3F" target="_blank"
+              rel="noopener">this wiki page</a>.</p>
+        </details>
+        <details>
+          <summary>Why does macOS block the first launch?</summary>
+          <p>The macOS build is an unsigned community build. Run <code>xattr -dr com.apple.quarantine
+              /Applications/veluna.app</code> in Terminal once, then open the app normally.</p>
+        </details>
+        <details>
+          <summary>Does it run on Intel Macs and older Linux distros?</summary>
+          <p>Prebuilt macOS releases target Apple Silicon, so Intel Macs need to build from source. Linux builds need
+            glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- COMMUNITY SECTION -->
+  <section id="community" class="section">
+    <div class="section-inner">
+      <span class="s-label reveal">Community</span>
+      <h2 class="s-head reveal d1">Join the Discussion</h2>
+      <p class="s-sub reveal d2">Report bugs, suggest new capabilities, or talk music with developers and listeners who
+        care about software freedom.</p>
+
+      <div class="community-grid reveal d3">
+        <div class="comm-card">
+          <div class="comm-icon">
+            <svg viewBox="0 0 127.14 96.36" fill="currentColor">
+              <path
+                d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z" />
+            </svg>
+          </div>
+          <div class="comm-title">Discord Server</div>
+          <div class="comm-desc">Connect with the community, participate in feature roadmap discussions, test
+            development builds, and share music playlists.</div>
+          <a href="https://discord.gg/u7QXUgPcqr" class="comm-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Join Discord
           </a>
-          <a href="https://discord.gg/u7QXUgPcqr" target="_blank" rel="noopener" aria-label="Discord">
-            <svg viewBox="0 0 127.14 96.36" fill="currentColor" style="width:15px;height:15px"><path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/></svg>
+        </div>
+
+        <div class="comm-card">
+          <div class="comm-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z" />
+            </svg>
+          </div>
+          <div class="comm-title">GitHub Repository</div>
+          <div class="comm-desc">Found an issue or want to contribute code? Open an issue or pull request. Veluna is
+            fully open-source and welcomes contributions.</div>
+          <a href="https://github.com/velunahq/veluna/issues" class="comm-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Open an Issue
           </a>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="footer-col">
-        <div class="footer-col-label">Product</div>
-        <a href="#features">Features</a>
-        <a href="#download">Download</a>
-        <a href="https://github.com/velunahq/veluna/releases" target="_blank" rel="noopener">Releases</a>
-        <a href="https://github.com/velunahq/veluna/releases/tag/v0.1.7" target="_blank" rel="noopener">Changelog</a>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-brand">
+            <img src="veluna_icon.png" alt="Veluna" class="nav-logo" width="24" height="24">
+            veluna
+          </div>
+          <div class="footer-tagline">
+            Free, open-source music player for Windows, macOS, and Linux. No ads, no tracking, zero subscriptions.
+          </div>
+          <div class="footer-social">
+            <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7C6.73 19.91 6.14 18 6.14 18c-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.115 2.51.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z" />
+              </svg>
+            </a>
+            <a href="https://discord.gg/u7QXUgPcqr" target="_blank" rel="noopener" aria-label="Discord">
+              <svg viewBox="0 0 127.14 96.36" fill="currentColor" style="width:15px;height:15px">
+                <path
+                  d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-label">Product</div>
+          <a href="#features">Features</a>
+          <a href="#download">Download</a>
+          <a href="https://github.com/velunahq/veluna/releases" target="_blank" rel="noopener">Releases</a>
+          <a href="https://github.com/velunahq/veluna/releases/tag/v0.1.7" target="_blank" rel="noopener">Changelog</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-label">Resources</div>
+          <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener">Source Code</a>
+          <a href="https://github.com/velunahq/veluna/issues" target="_blank" rel="noopener">Report an Issue</a>
+          <a href="https://github.com/velunahq/veluna/wiki" target="_blank" rel="noopener">Documentation</a>
+          <a href="#faq">FAQ</a>
+          <a href="#community">Community</a>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-label">License</div>
+          <a href="https://github.com/velunahq/veluna/blob/main/LICENSE" target="_blank" rel="noopener">GNU GPL-3.0</a>
+        </div>
       </div>
 
-      <div class="footer-col">
-        <div class="footer-col-label">Resources</div>
-        <a href="https://github.com/velunahq/veluna" target="_blank" rel="noopener">Source Code</a>
-        <a href="https://github.com/velunahq/veluna/issues" target="_blank" rel="noopener">Report an Issue</a>
-        <a href="https://github.com/velunahq/veluna/wiki" target="_blank" rel="noopener">Documentation</a>
-        <a href="#faq">FAQ</a>
-        <a href="#community">Community</a>
-      </div>
-
-      <div class="footer-col">
-        <div class="footer-col-label">License</div>
-        <a href="https://github.com/velunahq/veluna/blob/main/LICENSE" target="_blank" rel="noopener">GNU GPL-3.0</a>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          Copyright 2026 Veluna. Released under GNU General Public License v3.0.
+        </div>
       </div>
     </div>
+  </footer>
 
-    <div class="footer-bottom">
-      <div class="footer-copy">
-        Copyright 2026 Veluna. Released under GNU General Public License v3.0.
-      </div>
-    </div>
-  </div>
-</footer>
+  <button id="back-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+      stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5" />
+      <polyline points="5 12 12 5 19 12" />
+    </svg>
+  </button>
 
-<button id="back-top" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
-</button>
+  <script>
+      (function () {
+        // Sticky nav scrolled style
+        var nav = document.getElementById('nav');
+        window.addEventListener('scroll', function () {
+          nav.classList.toggle('scrolled', window.scrollY > 20);
+        }, {passive: true});
 
-<script>
-(function() {
-  // Sticky nav scrolled style
-  var nav = document.getElementById('nav');
-  window.addEventListener('scroll', function() {
-    nav.classList.toggle('scrolled', window.scrollY > 20);
-  }, { passive: true });
+        // Reading progress bar
+        var bar = document.getElementById('progress-bar');
+        window.addEventListener('scroll', function () {
+          var h = document.documentElement;
+          var pct = (window.scrollY / (h.scrollHeight - h.clientHeight)) * 100;
+          bar.style.width = pct + '%';
+        }, {passive: true});
 
-  // Reading progress bar
-  var bar = document.getElementById('progress-bar');
-  window.addEventListener('scroll', function() {
-    var h = document.documentElement;
-    var pct = (window.scrollY / (h.scrollHeight - h.clientHeight)) * 100;
-    bar.style.width = pct + '%';
-  }, { passive: true });
+        // Scroll reveal animations
+        var revealEls = document.querySelectorAll('.reveal');
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              io.unobserve(e.target);
+            }
+          });
+        }, {threshold: 0.05, rootMargin: '0px 0px -40px 0px'});
+        revealEls.forEach(function (el) {io.observe(el);});
 
-  // Scroll reveal animations
-  var revealEls = document.querySelectorAll('.reveal');
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(e) {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
-  revealEls.forEach(function(el) { io.observe(el); });
+        // Nav links active state scrollspy
+        var sections = ['features', 'download', 'faq', 'community'];
+        var navLinks = {};
+        sections.forEach(function (id) {
+          var el = document.querySelector('.nav-links a[href="#' + id + '"]');
+          if (el) navLinks[id] = el;
+        });
+        window.addEventListener('scroll', function () {
+          var y = window.scrollY + 120;
+          var active = null;
+          sections.forEach(function (id) {
+            var sec = document.getElementById(id);
+            if (sec && sec.offsetTop <= y) active = id;
+          });
+          Object.keys(navLinks).forEach(function (id) {
+            navLinks[id].classList.toggle('active', id === active);
+          });
+        }, {passive: true});
 
-  // Nav links active state scrollspy
-  var sections = ['features', 'download', 'faq', 'community'];
-  var navLinks = {};
-  sections.forEach(function(id) {
-    var el = document.querySelector('.nav-links a[href="#' + id + '"]');
-    if (el) navLinks[id] = el;
-  });
-  window.addEventListener('scroll', function() {
-    var y = window.scrollY + 120;
-    var active = null;
-    sections.forEach(function(id) {
-      var sec = document.getElementById(id);
-      if (sec && sec.offsetTop <= y) active = id;
-    });
-    Object.keys(navLinks).forEach(function(id) {
-      navLinks[id].classList.toggle('active', id === active);
-    });
-  }, { passive: true });
+        // Mobile drawer navigation
+        var mobileNav = document.getElementById('mobile-nav');
+        document.getElementById('ham').addEventListener('click', function () {
+          var isOpen = mobileNav.classList.toggle('open');
+          this.setAttribute('aria-expanded', isOpen);
+          document.getElementById('mobile-overlay').classList.toggle('open', isOpen);
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        });
+        document.addEventListener('keydown', function (e) {if (e.key === 'Escape') closeMobile();});
+        window.closeMobile = function () {
+          document.getElementById('ham').setAttribute('aria-expanded', 'false');
+          mobileNav.classList.remove('open');
+          document.getElementById('mobile-overlay').classList.remove('open');
+          document.body.style.overflow = '';
+        };
 
-  // Mobile drawer navigation
-  var mobileNav = document.getElementById('mobile-nav');
-  document.getElementById('ham').addEventListener('click', function() {
-    var isOpen = mobileNav.classList.toggle('open');
-    this.setAttribute('aria-expanded', isOpen);
-    document.getElementById('mobile-overlay').classList.toggle('open', isOpen);
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  });
-  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeMobile(); });
-  window.closeMobile = function() {
-    document.getElementById('ham').setAttribute('aria-expanded', 'false');
-    mobileNav.classList.remove('open');
-    document.getElementById('mobile-overlay').classList.remove('open');
-    document.body.style.overflow = '';
-  };
+        // Back to top button
+        var topBtn = document.getElementById('back-top');
+        window.addEventListener('scroll', function () {
+          topBtn.classList.toggle('show', window.scrollY > 500);
+        }, {passive: true});
+        topBtn.addEventListener('click', function () {
+          window.scrollTo({top: 0, behavior: 'smooth'});
+        });
 
-  // Back to top button
-  var topBtn = document.getElementById('back-top');
-  window.addEventListener('scroll', function() {
-    topBtn.classList.toggle('show', window.scrollY > 500);
-  }, { passive: true });
-  topBtn.addEventListener('click', function() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
+        // Client OS detection for download recommendation
+        var ua = navigator.userAgent || '';
+        var isMobile = /Android|iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        var isMac = !isMobile && /Macintosh|MacIntel|MacPPC|Mac68K/i.test(ua);
+        if (isMobile) document.getElementById('mobile-note').classList.add('show');
+        var isWin = !isMobile && /Win32|Win64|Windows|WinCE/i.test(ua);
+        var isLinux = !isMobile && /Linux/i.test(ua);
 
-  // Client OS detection for download recommendation
-  var ua = navigator.userAgent || '';
-  var isMobile = /Android|iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var isMac = !isMobile && /Macintosh|MacIntel|MacPPC|Mac68K/i.test(ua);
-  if (isMobile) document.getElementById('mobile-note').classList.add('show');
-  var isWin = !isMobile && /Win32|Win64|Windows|WinCE/i.test(ua);
-  var isLinux = !isMobile && /Linux/i.test(ua);
+        var targetId = isLinux ? 'card-linux' : (isWin ? 'card-windows' : (isMac ? 'card-macos' : null));
+        var badgeId = isLinux ? 'badge-linux' : (isWin ? 'badge-windows' : (isMac ? 'badge-macos' : null));
 
-  var targetId = isLinux ? 'card-linux' : (isWin ? 'card-windows' : (isMac ? 'card-macos' : null));
-  var badgeId = isLinux ? 'badge-linux' : (isWin ? 'badge-windows' : (isMac ? 'badge-macos' : null));
-
-  if (targetId) {
-    var card = document.getElementById(targetId);
-    if (card) { card.classList.add('is-active-os'); var g = document.getElementById('dl-grid'); if (g && g.firstElementChild !== card) g.insertBefore(card, g.firstElementChild); }
-    var badge = document.getElementById(badgeId);
-    if (badge) badge.style.display = 'inline-block';
-  }
-
-  // Live GitHub star counter
-  var starEl = document.getElementById('gh-star-count');
-  var cachedStars = null;
-  try { cachedStars = localStorage.getItem('veluna_gh_stars'); } catch (e) {}
-  if (cachedStars && starEl) {
-    starEl.textContent = cachedStars;
-  }
-  fetch('https://api.github.com/repos/velunahq/veluna')
-    .then(function(res) { return res.ok ? res.json() : null; })
-    .then(function(repo) {
-      if (!repo || typeof repo.stargazers_count !== 'number') return;
-      var count = repo.stargazers_count;
-      var formatted = count >= 1000 ? (count / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : count.toString();
-      if (starEl) starEl.textContent = formatted;
-      try { localStorage.setItem('veluna_gh_stars', formatted); } catch (e) {}
-    })
-    .catch(function() {});
-
-  // Fetch release assets from GitHub API
-  fetch('https://api.github.com/repos/velunahq/veluna/releases/latest')
-    .then(function(res) { return res.ok ? res.json() : null; })
-    .then(function(rel) {
-      if (!rel || !rel.assets) return;
-      var tag = rel.tag_name || 'v0.1.7';
-      var cl = document.querySelector('.footer-col a[href*="/releases/tag/"]');
-      if (cl && rel.html_url) cl.href = rel.html_url;
-      var chip = document.getElementById('latest-version-chip');
-      if (chip) {
-        chip.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px;color:var(--accent)"><polyline points="20 6 9 17 4 12"/></svg> ' + tag + ' - Latest Release';
-      }
-
-      rel.assets.forEach(function(a) {
-        var name = (a.name || '').toLowerCase();
-        var url = a.browser_download_url;
-        if (name.endsWith('.appimage')) {
-          var el = document.getElementById('dl-appimage');
-          if (el) el.href = url;
-        } else if (name.endsWith('.deb')) {
-          var el = document.getElementById('dl-deb');
-          if (el) el.href = url;
-        } else if (name.endsWith('.rpm')) {
-          var el = document.getElementById('dl-rpm');
-          if (el) el.href = url;
-        } else if (name.includes('.pkg.tar.zst')) {
-          var el = document.getElementById('dl-arch');
-          if (el) el.href = url;
-        } else if (name.endsWith('.exe')) {
-          var el = document.getElementById('dl-exe');
-          if (el) el.href = url;
-        } else if (name.endsWith('.msi')) {
-          var el = document.getElementById('dl-msi');
-          if (el) el.href = url;
-        } else if (name.endsWith('.dmg')) {
-          var el = document.getElementById('dl-dmg');
-          if (el) el.href = url;
+        if (targetId) {
+          var card = document.getElementById(targetId);
+          if (card) {card.classList.add('is-active-os'); var g = document.getElementById('dl-grid'); if (g && g.firstElementChild !== card) g.insertBefore(card, g.firstElementChild);}
+          var badge = document.getElementById(badgeId);
+          if (badge) badge.style.display = 'inline-block';
         }
-      });
-    })
-    .catch(function() {});
 
-  // Smooth FAQ open/close
-  (function initFaq() {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-    var ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
-    document.querySelectorAll('.faq-list details').forEach(function(d) {
-      var sum = d.querySelector('summary');
-      var body = d.querySelector('p');
-      var anim = null;
-      function done() { d.style.height = ''; d.style.overflow = ''; d.classList.remove('closing'); anim = null; }
-      sum.addEventListener('click', function(e) {
-        e.preventDefault();
-        if (reduce.matches || !d.animate) { d.open = !d.open; return; }
-        if (anim) anim.finish();
-        var start = d.offsetHeight;
-        d.style.overflow = 'hidden';
-        if (d.open) {
-          d.classList.add('closing');
-          anim = d.animate({ height: [start + 'px', sum.offsetHeight + 'px'] }, { duration: 320, easing: ease });
-          anim.onfinish = function() { d.open = false; done(); };
-        } else {
-          d.open = true;
-          var end = d.offsetHeight;
-          anim = d.animate({ height: [start + 'px', end + 'px'] }, { duration: 380, easing: ease });
-          body.animate({ opacity: [0, 1], transform: ['translateY(-6px)', 'none'] }, { duration: 380, easing: ease });
-          anim.onfinish = done;
+        // Live GitHub star counter
+        var starEl = document.getElementById('gh-star-count');
+        var cachedStars = null;
+        try {cachedStars = localStorage.getItem('veluna_gh_stars');} catch (e) { }
+        if (cachedStars && starEl) {
+          starEl.textContent = cachedStars;
         }
-      });
-    });
-  })();
+        fetch('https://api.github.com/repos/velunahq/veluna')
+          .then(function (res) {return res.ok ? res.json() : null;})
+          .then(function (repo) {
+            if (!repo || typeof repo.stargazers_count !== 'number') return;
+            var count = repo.stargazers_count;
+            var formatted = count >= 1000 ? (count / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : count.toString();
+            if (starEl) starEl.textContent = formatted;
+            try {localStorage.setItem('veluna_gh_stars', formatted);} catch (e) { }
+          })
+          .catch(function () { });
 
-  // Mockup Screenshot Switcher (ss1 / ss2)
-  (function initMockupSwitcher() {
-    var slides = [
-      { title: 'Veluna · Home' },
-      { title: 'Veluna · Synced Lyrics' }
-    ];
-    var currentIndex = 0;
-    var trackEl = document.getElementById('mockup-track');
-    var slideEls = document.querySelectorAll('.mockup-slide');
-    if (!trackEl || !slideEls.length) return;
+        // Fetch release assets from GitHub API
+        fetch('https://api.github.com/repos/velunahq/veluna/releases/latest')
+          .then(function (res) {return res.ok ? res.json() : null;})
+          .then(function (rel) {
+            if (!rel || !rel.assets) return;
+            var tag = rel.tag_name || 'v0.1.7';
+            var cl = document.querySelector('.footer-col a[href*="/releases/tag/"]');
+            if (cl && rel.html_url) cl.href = rel.html_url;
+            var chip = document.getElementById('latest-version-chip');
+            if (chip) {
+              chip.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px;color:var(--accent)"><polyline points="20 6 9 17 4 12"/></svg> ' + tag + ' - Latest Release';
+            }
 
-    var titleEl = document.getElementById('mockup-title');
+            rel.assets.forEach(function (a) {
+              var name = (a.name || '').toLowerCase();
+              var url = a.browser_download_url;
+              if (name.endsWith('.appimage')) {
+                var el = document.getElementById('dl-appimage');
+                if (el) el.href = url;
+              } else if (name.endsWith('.deb')) {
+                var el = document.getElementById('dl-deb');
+                if (el) el.href = url;
+              } else if (name.endsWith('.rpm')) {
+                var el = document.getElementById('dl-rpm');
+                if (el) el.href = url;
+              } else if (name.includes('.pkg.tar.zst')) {
+                var el = document.getElementById('dl-arch');
+                if (el) el.href = url;
+              } else if (name.endsWith('.exe')) {
+                var el = document.getElementById('dl-exe');
+                if (el) el.href = url;
+              } else if (name.endsWith('.msi')) {
+                var el = document.getElementById('dl-msi');
+                if (el) el.href = url;
+              } else if (name.endsWith('.dmg')) {
+                var el = document.getElementById('dl-dmg');
+                if (el) el.href = url;
+              }
+            });
+          })
+          .catch(function () { });
 
-    function showSlide(idx) {
-      if (idx < 0) idx = slides.length - 1;
-      if (idx >= slides.length) idx = 0;
-      currentIndex = idx;
+        // Smooth FAQ open/close
+        (function initFaq() {
+          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+          var ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
+          document.querySelectorAll('.faq-list details').forEach(function (d) {
+            var sum = d.querySelector('summary');
+            var body = d.querySelector('p');
+            var anim = null;
+            function done() {d.style.height = ''; d.style.overflow = ''; d.classList.remove('closing'); anim = null;}
+            sum.addEventListener('click', function (e) {
+              e.preventDefault();
+              if (reduce.matches || !d.animate) {d.open = !d.open; return;}
+              if (anim) anim.finish();
+              var start = d.offsetHeight;
+              d.style.overflow = 'hidden';
+              if (d.open) {
+                d.classList.add('closing');
+                anim = d.animate({height: [start + 'px', sum.offsetHeight + 'px']}, {duration: 320, easing: ease});
+                anim.onfinish = function () {d.open = false; done();};
+              } else {
+                d.open = true;
+                var end = d.offsetHeight;
+                anim = d.animate({height: [start + 'px', end + 'px']}, {duration: 380, easing: ease});
+                body.animate({opacity: [0, 1], transform: ['translateY(-6px)', 'none']}, {duration: 380, easing: ease});
+                anim.onfinish = done;
+              }
+            });
+          });
+        })();
 
-      trackEl.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';
+        // Mockup Screenshot Switcher (ss1 / ss2)
+        (function initMockupSwitcher() {
+          var slides = [
+            {title: 'Veluna · Home'},
+            {title: 'Veluna · Synced Lyrics'}
+          ];
+          var currentIndex = 0;
+          var trackEl = document.getElementById('mockup-track');
+          var slideEls = document.querySelectorAll('.mockup-slide');
+          if (!trackEl || !slideEls.length) return;
 
-      for (var i = 0; i < slideEls.length; i++) {
-        slideEls[i].classList.toggle('active', i === currentIndex);
-      }
+          var titleEl = document.getElementById('mockup-title');
 
-      if (titleEl && slides[currentIndex]) {
-        titleEl.textContent = slides[currentIndex].title;
-      }
-    }
+          function showSlide(idx) {
+            if (idx < 0) idx = slides.length - 1;
+            if (idx >= slides.length) idx = 0;
+            currentIndex = idx;
 
-    // Side floating arrow buttons
-    var arrowPrev = document.getElementById('mockup-arrow-prev');
-    var arrowNext = document.getElementById('mockup-arrow-next');
-    if (arrowPrev) arrowPrev.addEventListener('click', function(e) {
-      e.stopPropagation();
-      showSlide(currentIndex - 1);
-    });
-    if (arrowNext) arrowNext.addEventListener('click', function(e) {
-      e.stopPropagation();
-      showSlide(currentIndex + 1);
-    });
+            trackEl.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';
 
-    // Keyboard navigation when mockup is focused
-    var mockupWin = document.querySelector('.mockup-window');
-    if (mockupWin) {
-      mockupWin.setAttribute('tabindex', '0');
-      mockupWin.addEventListener('keydown', function(e) {
-        if (e.key === 'ArrowLeft') {
-          showSlide(currentIndex - 1);
-        } else if (e.key === 'ArrowRight') {
-          showSlide(currentIndex + 1);
-        }
-      });
+            for (var i = 0; i < slideEls.length; i++) {
+              slideEls[i].classList.toggle('active', i === currentIndex);
+            }
 
-      // Touch / swipe support on mobile
-      var touchStartX = 0;
-      mockupWin.addEventListener('touchstart', function(e) {
-        if (e.changedTouches && e.changedTouches[0]) {
-          touchStartX = e.changedTouches[0].clientX;
-        }
-      }, { passive: true });
-
-      mockupWin.addEventListener('touchend', function(e) {
-        if (e.changedTouches && e.changedTouches[0]) {
-          var touchEndX = e.changedTouches[0].clientX;
-          var diff = touchEndX - touchStartX;
-          if (diff > 45) {
-            showSlide(currentIndex - 1);
-          } else if (diff < -45) {
-            showSlide(currentIndex + 1);
+            if (titleEl && slides[currentIndex]) {
+              titleEl.textContent = slides[currentIndex].title;
+            }
           }
-        }
-      }, { passive: true });
-    }
-  })();
-})();
-</script>
+
+          // Side floating arrow buttons
+          var arrowPrev = document.getElementById('mockup-arrow-prev');
+          var arrowNext = document.getElementById('mockup-arrow-next');
+          if (arrowPrev) arrowPrev.addEventListener('click', function (e) {
+            e.stopPropagation();
+            showSlide(currentIndex - 1);
+          });
+          if (arrowNext) arrowNext.addEventListener('click', function (e) {
+            e.stopPropagation();
+            showSlide(currentIndex + 1);
+          });
+
+          // Keyboard navigation when mockup is focused
+          var mockupWin = document.querySelector('.mockup-window');
+          if (mockupWin) {
+            mockupWin.setAttribute('tabindex', '0');
+            mockupWin.addEventListener('keydown', function (e) {
+              if (e.key === 'ArrowLeft') {
+                showSlide(currentIndex - 1);
+              } else if (e.key === 'ArrowRight') {
+                showSlide(currentIndex + 1);
+              }
+            });
+
+            // Touch / swipe support on mobile
+            var touchStartX = 0;
+            mockupWin.addEventListener('touchstart', function (e) {
+              if (e.changedTouches && e.changedTouches[0]) {
+                touchStartX = e.changedTouches[0].clientX;
+              }
+            }, {passive: true});
+
+            mockupWin.addEventListener('touchend', function (e) {
+              if (e.changedTouches && e.changedTouches[0]) {
+                var touchEndX = e.changedTouches[0].clientX;
+                var diff = touchEndX - touchStartX;
+                if (diff > 45) {
+                  showSlide(currentIndex - 1);
+                } else if (diff < -45) {
+                  showSlide(currentIndex + 1);
+                }
+              }
+            }, {passive: true});
+          }
+        })();
+      })();
+  </script>
 </body>
+
 </html>
