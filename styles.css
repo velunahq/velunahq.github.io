@@ -837,18 +837,15 @@ html.js .reveal.is-visible .faq-item:nth-child(n + 7) {
 }
 
 .glide-card {
+  --depth-scale: 1;
+  --depth-opacity: 1;
   position: relative;
   flex: 0 0 auto;
   width: min(920px, 76vw);
-  opacity: 1;
-  transform: none;
+  opacity: var(--depth-opacity);
+  transform: scale(var(--depth-scale));
+  will-change: transform, opacity;
   cursor: pointer;
-  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.glide-card:hover,
-.glide-card:focus-visible {
-  transform: translateY(-4px);
 }
 
 .glide-card img {
@@ -857,14 +854,25 @@ html.js .reveal.is-visible .faq-item:nth-child(n + 7) {
   display: block;
   border-radius: 0;
   border: 1px solid rgba(255, 255, 255, 0.06);
+  border-top-color: rgba(255, 255, 255, 0.12);
   box-shadow: 0 32px 90px -24px rgba(0, 0, 0, 0.88);
   pointer-events: none;
-  transition: border-color 240ms ease;
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), border-color 220ms ease, box-shadow 220ms ease;
 }
 
-.glide-card:hover img,
+@media (hover: hover) {
+  .glide-card:hover img {
+    transform: scale(1.012);
+    border-color: rgba(255, 255, 255, 0.14);
+    border-top-color: rgba(255, 255, 255, 0.34);
+    box-shadow: 0 38px 96px -22px rgba(0, 0, 0, 0.94);
+  }
+}
+
 .glide-card:focus-visible img {
-  border-color: rgba(255, 255, 255, 0.22);
+  transform: scale(1.012);
+  border-color: rgba(255, 255, 255, 0.18);
+  border-top-color: rgba(255, 255, 255, 0.4);
 }
 
 .glide-controls {
@@ -1940,6 +1948,16 @@ html.js .os-tab[aria-selected="true"] {
     transform: none !important;
     transition: none !important;
     transition-delay: 0ms !important;
+  }
+
+  .glide-card {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .glide-card img {
+    transition: none !important;
+    transform: none !important;
   }
 }
 

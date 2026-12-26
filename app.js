@@ -320,8 +320,27 @@
       return ((val % loopWidth) + loopWidth) % loopWidth;
     }
 
+    function updateCardDepth() {
+      if (prefersReduced) return;
+      var viewHalf = glideViewport.clientWidth / 2;
+      if (viewHalf <= 0) return;
+      var center = offset + viewHalf;
+      var cards = glideTrack.children;
+      for (var i = 0; i < cards.length; i++) {
+        var card = cards[i];
+        var cardCenter = card.offsetLeft + card.offsetWidth / 2;
+        var t = Math.min(Math.abs(cardCenter - center) / Math.max(viewHalf, 1), 1);
+        var eased = t * t * (3 - 2 * t);
+        var depthScale = 1 - 0.05 * eased;
+        var depthOpacity = 1 - 0.32 * eased;
+        card.style.setProperty('--depth-scale', depthScale.toFixed(4));
+        card.style.setProperty('--depth-opacity', depthOpacity.toFixed(3));
+      }
+    }
+
     function renderOffset() {
       glideTrack.style.transform = 'translate3d(' + (-offset).toFixed(2) + 'px, 0, 0)';
+      updateCardDepth();
     }
 
     function setActiveTab(idx) {
