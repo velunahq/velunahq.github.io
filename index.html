@@ -476,8 +476,14 @@
 
           <div class="release-meta">
             <p class="release-status" id="release-status" aria-live="polite">Checking latest release...</p>
-            <a href="https://github.com/velunahq/veluna/releases" class="text-link release-all-link" target="_blank"
-              rel="noopener">All releases on GitHub</a>
+            <a href="https://github.com/velunahq/veluna/releases" class="release-all-link" target="_blank"
+              rel="noopener">
+              <span>All releases on GitHub</span>
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 3.5h6.5V10M12.5 3.5 3.5 12.5" />
+              </svg>
+            </a>
           </div>
 
           <p class="mobile-note" id="mobile-note" hidden>
@@ -487,102 +493,110 @@
 
         <div class="download-stage">
           <div class="os-panel" role="tabpanel" id="panel-linux" aria-labelledby="tab-linux">
-            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-appimage" class="dl-primary">
-              <span class="dl-primary-text">
-                <span class="dl-primary-title">Download AppImage</span>
-                <span class="dl-primary-sub">Portable for any distro · Auto-updates</span>
-              </span>
-              <span class="dl-primary-right">
-                <span class="dl-primary-ext">.AppImage</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                </svg>
-              </span>
-            </a>
+            <div class="dl-console">
+              <div class="dl-console-head">
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-appimage" class="dl-primary">
+                  <span class="dl-primary-text">
+                    <span class="dl-primary-title">Download AppImage</span>
+                    <span class="dl-primary-sub">Portable for any distro · Auto-updates</span>
+                  </span>
+                  <span class="dl-primary-right">
+                    <span class="dl-primary-ext">.AppImage</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
 
-            <div class="dl-secondary-grid">
-              <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-deb" class="dl-tile">
-                <span class="dl-tile-top">
-                  <span class="dl-tile-title">Debian &amp; Ubuntu</span>
-                  <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
-                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                  </svg>
-                </span>
-                <span class="dl-tile-ext">.deb</span>
-              </a>
-              <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-rpm" class="dl-tile">
-                <span class="dl-tile-top">
-                  <span class="dl-tile-title">Fedora &amp; RHEL</span>
-                  <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
-                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                  </svg>
-                </span>
-                <span class="dl-tile-ext">.rpm · mpv-libs</span>
-              </a>
-              <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-arch" class="dl-tile">
-                <span class="dl-tile-top">
-                  <span class="dl-tile-title">Arch Linux</span>
-                  <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
-                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
-                    <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                  </svg>
-                </span>
-                <span class="dl-tile-ext">.pkg.tar.zst</span>
-              </a>
-            </div>
+              <div class="dl-secondary-grid">
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-deb" class="dl-tile">
+                  <span class="dl-tile-top">
+                    <span class="dl-tile-title">Debian &amp; Ubuntu</span>
+                    <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                  <span class="dl-tile-ext">.deb</span>
+                </a>
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-rpm" class="dl-tile">
+                  <span class="dl-tile-top">
+                    <span class="dl-tile-title">Fedora &amp; RHEL</span>
+                    <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                  <span class="dl-tile-ext">.rpm · mpv-libs</span>
+                </a>
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-arch" class="dl-tile">
+                  <span class="dl-tile-top">
+                    <span class="dl-tile-title">Arch Linux</span>
+                    <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                      aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                  <span class="dl-tile-ext">.pkg.tar.zst</span>
+                </a>
+              </div>
 
-            <div class="cmd-strip">
-              <span class="cmd-prompt" aria-hidden="true">$</span>
-              <code id="cmd-linux">curl -fsSL https://velunahq.github.io/install.sh | bash</code>
-              <button type="button" class="copy-btn" data-copy="cmd-linux">
-                <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                <span class="copy-label">Copy</span>
-              </button>
+              <div class="cmd-strip">
+                <span class="cmd-prompt" aria-hidden="true">$</span>
+                <code id="cmd-linux">curl -fsSL https://velunahq.github.io/install.sh | bash</code>
+                <button type="button" class="copy-btn" data-copy="cmd-linux">
+                  <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
             </div>
 
             <p class="os-note">Requires glibc 2.39+ (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p>
           </div>
 
           <div class="os-panel" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" hidden>
-            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-exe" class="dl-primary">
-              <span class="dl-primary-text">
-                <span class="dl-primary-title">Download Installer</span>
-                <span class="dl-primary-sub">Standard setup · Auto-updates</span>
-              </span>
-              <span class="dl-primary-right">
-                <span class="dl-primary-ext">.exe</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                </svg>
-              </span>
-            </a>
+            <div class="dl-console">
+              <div class="dl-console-head">
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-exe" class="dl-primary">
+                  <span class="dl-primary-text">
+                    <span class="dl-primary-title">Download Installer</span>
+                    <span class="dl-primary-sub">Standard setup · Auto-updates</span>
+                  </span>
+                  <span class="dl-primary-right">
+                    <span class="dl-primary-ext">.exe</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
 
-            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-msi" class="dl-tile dl-tile-wide">
-              <span class="dl-tile-title">MSI Package</span>
-              <span class="dl-tile-right">
-                <span class="dl-tile-ext">Standalone · .msi</span>
-                <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
-                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                </svg>
-              </span>
-            </a>
+              <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-msi" class="dl-tile dl-tile-wide">
+                <span class="dl-tile-title">MSI Package</span>
+                <span class="dl-tile-right">
+                  <span class="dl-tile-ext">Standalone · .msi</span>
+                  <svg class="dl-tile-icon" width="14" height="14" viewBox="0 0 16 16" fill="none"
+                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                  </svg>
+                </span>
+              </a>
+            </div>
 
             <p class="os-note">
               Windows SmartScreen warning on first run?
@@ -592,48 +606,52 @@
           </div>
 
           <div class="os-panel" role="tabpanel" id="panel-macos" aria-labelledby="tab-macos" hidden>
-            <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-dmg" class="dl-primary">
-              <span class="dl-primary-text">
-                <span class="dl-primary-title">Download for Apple Silicon</span>
-                <span class="dl-primary-sub">Disk image · Auto-updates</span>
-              </span>
-              <span class="dl-primary-right">
-                <span class="dl-primary-ext">.dmg</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
-                </svg>
-              </span>
-            </a>
+            <div class="dl-console">
+              <div class="dl-console-head">
+                <a href="https://github.com/velunahq/veluna/releases/latest" id="dl-dmg" class="dl-primary">
+                  <span class="dl-primary-text">
+                    <span class="dl-primary-title">Download for Apple Silicon</span>
+                    <span class="dl-primary-sub">Disk image · Auto-updates</span>
+                  </span>
+                  <span class="dl-primary-right">
+                    <span class="dl-primary-ext">.dmg</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" />
+                    </svg>
+                  </span>
+                </a>
+              </div>
 
-            <a href="https://github.com/velunahq/veluna#building-from-source" id="dl-intel" class="dl-tile dl-tile-wide"
-              target="_blank" rel="noopener">
-              <span class="dl-tile-title">Intel Mac</span>
-              <span class="dl-tile-right">
-                <span class="dl-tile-ext">Build from source</span>
-                <svg class="dl-tile-icon dl-tile-icon-ext" width="14" height="14" viewBox="0 0 16 16" fill="none"
-                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M6.5 3.5h6v6M12.5 3.5l-8 8" />
-                </svg>
-              </span>
-            </a>
+              <a href="https://github.com/velunahq/veluna#building-from-source" id="dl-intel" class="dl-tile dl-tile-wide"
+                target="_blank" rel="noopener">
+                <span class="dl-tile-title">Intel Mac</span>
+                <span class="dl-tile-right">
+                  <span class="dl-tile-ext">Build from source</span>
+                  <svg class="dl-tile-icon dl-tile-icon-ext" width="14" height="14" viewBox="0 0 16 16" fill="none"
+                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M6.5 3.5h6v6M12.5 3.5l-8 8" />
+                  </svg>
+                </span>
+              </a>
 
-            <div class="cmd-strip">
-              <span class="cmd-prompt" aria-hidden="true">$</span>
-              <code id="cmd-macos">xattr -dr com.apple.quarantine /Applications/veluna.app</code>
-              <button type="button" class="copy-btn" data-copy="cmd-macos">
-                <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                <span class="copy-label">Copy</span>
-              </button>
+              <div class="cmd-strip">
+                <span class="cmd-prompt" aria-hidden="true">$</span>
+                <code id="cmd-macos">xattr -dr com.apple.quarantine /Applications/veluna.app</code>
+                <button type="button" class="copy-btn" data-copy="cmd-macos">
+                  <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
             </div>
 
             <p class="os-note">Unsigned community build: run the command above once after moving to Applications.</p>
