@@ -248,19 +248,19 @@
     <section class="glide-section" id="showcase" aria-label="Veluna screenshots">
       <div class="glide-viewport" id="glide-viewport">
         <div class="glide-track" id="glide-track">
-          <figure class="glide-card is-active" data-index="0" data-title="01 · Home" role="button" tabindex="0"
+          <figure class="glide-card is-active" data-index="0" data-title="Home" role="button" tabindex="0"
             aria-label="Preview Home screenshot full screen">
             <img src="screenshots/ss1.png"
               alt="Veluna desktop app Home screen with playlists, mood filters, shortcuts, familiar artists, and playback controls"
               width="1902" height="1029" fetchpriority="high" draggable="false">
           </figure>
-          <figure class="glide-card" data-index="1" data-title="02 · Album" role="button" tabindex="0"
+          <figure class="glide-card" data-index="1" data-title="Album" role="button" tabindex="0"
             aria-label="Preview Album screenshot full screen">
             <img src="screenshots/ss3.png"
               alt="Veluna desktop app album view showing The Best of Sade tracklist, play counts, and playback bar"
               width="1902" height="1033" loading="lazy" draggable="false">
           </figure>
-          <figure class="glide-card" data-index="2" data-title="03 · Lyrics" role="button" tabindex="0"
+          <figure class="glide-card" data-index="2" data-title="Lyrics" role="button" tabindex="0"
             aria-label="Preview Lyrics screenshot full screen">
             <img src="screenshots/ss2.png"
               alt="Veluna desktop app Theater Mode showing album artwork beside synchronized scrolling lyrics"
@@ -623,69 +623,133 @@
     <!-- 5. FAQ & Open-Source Closing -->
     <section class="faq-section" id="faq">
       <div class="container reveal">
-        <div class="faq-grid">
-          <div class="faq-rail">
-            <h2 class="faq-heading">Common questions</h2>
-            <p class="faq-sub">Still have a question? Ask on <a href="https://discord.gg/u7QXUgPcqr" class="text-link"
-                target="_blank" rel="noopener">Discord</a> or open an issue on <a
-                href="https://github.com/velunahq/veluna/issues" class="text-link" target="_blank"
-                rel="noopener">GitHub</a>.</p>
+        <div class="faq-head">
+          <h2 class="faq-heading">Common questions</h2>
+          <p class="faq-sub">Still have a question? Ask on <a href="https://discord.gg/u7QXUgPcqr" class="text-link"
+              target="_blank" rel="noopener">Discord</a> or open an issue on <a
+              href="https://github.com/velunahq/veluna/issues" class="text-link" target="_blank"
+              rel="noopener">GitHub</a>.</p>
+        </div>
+
+        <div class="faq-list faq-columns">
+          <div class="faq-col">
+            <h3 class="faq-col-label">General &amp; features</h3>
+            <div class="faq-col-items">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Is Veluna really free?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Yes. Veluna is open source under the GNU GPL-3.0 license, with no ads, no
+                  subscriptions, and no paywalls.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Does Veluna collect any data?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">No. There are no analytics, cookies, or telemetry. Your playlists, history, and
+                  listening stats stay on your device in an encrypted local database.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Do I need a Google or YouTube account to use Veluna?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">No. Veluna streams and downloads out of the box without signing in. You only
+                  connect optional accounts if you want Last.fm or ListenBrainz scrobbling.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Can I move my Spotify playlists over?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Yes. Paste the link of any public Spotify playlist and Veluna imports the songs
+                  automatically.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">What formats and quality can I download offline?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">You can download single tracks, full albums, or entire playlists in MP3, Opus, or
+                  M4A with High, Medium, or Low quality presets. Artist tags, metadata, and album cover art are embedded
+                  automatically.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">How do updates and settings backups work?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">The Windows <code>.exe</code> installer, macOS <code>.dmg</code>, and Linux
+                  <code>.AppImage</code> check for updates automatically. You can also back up and restore your full
+                  configuration as JSON anytime in Settings.</p>
+              </details>
+            </div>
           </div>
 
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Is Veluna really free?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">Yes. Veluna is open source under the GNU GPL-3.0 license, with no ads, no
-                subscriptions, and no paywalls.</p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Does Veluna collect any data?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">No. There are no analytics, cookies, or telemetry. Your playlists, history, and
-                listening stats stay on your device in an encrypted local database.</p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Can I move my Spotify playlists over?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">Yes. Paste the link of any public Spotify playlist and Veluna imports the songs
-                automatically.</p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Why does Windows say Veluna is unsafe?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">Windows SmartScreen warns about apps that are new or not widely downloaded yet.
-                Veluna is a small free project, and all source code is public on GitHub. Read the steps to open it on
-                <a href="https://github.com/velunahq/veluna/wiki/Why-does-Windows-flag-Veluna-as-unsafe%3F"
-                  class="text-link" target="_blank" rel="noopener">this wiki page</a>.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Why does macOS block the first launch?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">The macOS build is an unsigned community build. Run
-                <code>xattr -dr com.apple.quarantine /Applications/veluna.app</code> in Terminal once, then open the app
-                normally.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Does it run on Intel Macs and older Linux distros?</span>
-                <span class="faq-icon" aria-hidden="true">+</span>
-              </summary>
-              <p class="faq-answer">Prebuilt macOS releases target Apple Silicon, so Intel Macs need to build from
-                source. Linux builds require glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p>
-            </details>
+          <div class="faq-col">
+            <h3 class="faq-col-label">Installation &amp; platforms</h3>
+            <div class="faq-col-items">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Why does Windows say Veluna is unsafe?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Windows SmartScreen warns about apps that are new or not widely downloaded yet.
+                  Veluna is a small free project, and all source code is public on GitHub. Read the steps to open it on
+                  <a href="https://github.com/velunahq/veluna/wiki/Why-does-Windows-flag-Veluna-as-unsafe%3F"
+                    class="text-link" target="_blank" rel="noopener">this wiki page</a>.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Why does macOS block the first launch?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">The macOS build is an unsigned community build. Run
+                  <code>xattr -dr com.apple.quarantine /Applications/veluna.app</code> in Terminal once, then open the app
+                  normally.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Do I need to install ffmpeg, mpv, or yt-dlp myself?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">No for prebuilt desktop releases. Required audio and conversion dependencies are
+                  bundled so playback and downloads work right away (Fedora and RHEL <code>.rpm</code> builds pull
+                  <code>mpv-libs</code> through <code>dnf</code>). You only need to install them manually if building
+                  from source.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Does it run on Intel Macs and older Linux distros?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Prebuilt macOS releases target Apple Silicon, so Intel Macs need to build from
+                  source. Linux builds require glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">Is there a mobile version for Android or iOS?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Veluna is built for desktop (Windows, macOS, and Linux). A native Kotlin Android
+                  companion app (<a href="https://github.com/velunahq/veluna-android" class="text-link" target="_blank"
+                    rel="noopener">veluna-android</a>) is also being developed on GitHub. There is no iOS app.</p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q">How do I uninstall Veluna or move to a new computer?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </summary>
+                <p class="faq-answer">Uninstall Veluna like any native app through Windows Settings, by removing
+                  <code>veluna.app</code> on macOS, or with your Linux package manager (or deleting the AppImage). To
+                  move to another machine, export your JSON backup from Settings and copy your downloaded music
+                  folder.</p>
+              </details>
+            </div>
           </div>
         </div>
 
@@ -809,7 +873,7 @@
       <img src="screenshots/ss1.png" alt="Veluna full screen screenshot preview" class="lightbox-img" id="lightbox-img"
         width="1902" height="1029">
       <div class="lightbox-bar">
-        <span class="lightbox-title" id="lightbox-title">01 · Home</span>
+        <span class="lightbox-title" id="lightbox-title">Home</span>
         <div class="lightbox-actions">
           <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous screenshot">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"

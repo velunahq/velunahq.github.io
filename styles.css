@@ -246,6 +246,10 @@ html.js .reveal.is-visible .faq-item:nth-child(6) {
   transition-delay: 200ms, 200ms, 0ms, 0ms;
 }
 
+html.js .reveal.is-visible .faq-item:nth-child(n + 7) {
+  transition-delay: 240ms, 240ms, 0ms, 0ms;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1473,36 +1477,55 @@ html.js .os-tab[aria-selected="true"] {
   padding-block: clamp(72px, 9vw, 120px);
 }
 
-.faq-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr);
-  gap: clamp(32px, 5vw, 72px);
-  align-items: start;
-}
-
-.faq-rail {
-  position: sticky;
-  top: calc(var(--header-h) + 32px);
+.faq-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 32px;
+  flex-wrap: wrap;
+  margin-bottom: clamp(36px, 4.5vw, 52px);
 }
 
 .faq-heading {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.02;
   letter-spacing: -0.035em;
   color: var(--fg);
 }
 
 .faq-sub {
-  margin-top: 14px;
   font-size: 0.9375rem;
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--fg-muted);
-  max-width: 30ch;
+  max-width: 36ch;
 }
 
-.faq-list {
+.faq-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px clamp(32px, 5vw, 64px);
+  align-items: start;
+}
+
+.faq-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.faq-col-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #6e6e6e;
+  margin-bottom: 14px;
+}
+
+.faq-col-items {
   display: flex;
   flex-direction: column;
   border-top: 1px solid var(--border);
@@ -1528,9 +1551,9 @@ html.js .os-tab[aria-selected="true"] {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  min-height: 60px;
-  padding: 22px 4px;
-  font-size: 1.0625rem;
+  min-height: 58px;
+  padding: 18px 2px;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--fg);
 }
@@ -1926,14 +1949,10 @@ html.js .os-tab[aria-selected="true"] {
 @media (max-width: 960px) {
   .promo-head,
   .download-layout,
-  .faq-grid,
+  .faq-columns,
   .closing-grid {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
-  }
-
-  .faq-rail {
-    position: static;
   }
 
   .showcase-media-wrap {
