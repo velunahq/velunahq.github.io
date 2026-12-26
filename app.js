@@ -15,18 +15,12 @@
   // 0. Header frosted state on scroll
   // -----------------------------------------------------------
   var siteHeader = document.querySelector('.site-header');
-  var heroSection = document.querySelector('.hero');
   if (siteHeader) {
     function syncHeaderScroll() {
       siteHeader.classList.toggle('is-scrolled', window.scrollY > 24);
-      var pastHero = heroSection
-        ? heroSection.getBoundingClientRect().bottom <= siteHeader.offsetHeight
-        : window.scrollY > 360;
-      siteHeader.classList.toggle('past-hero', pastHero);
     }
     syncHeaderScroll();
     window.addEventListener('scroll', syncHeaderScroll, { passive: true });
-    window.addEventListener('resize', syncHeaderScroll, { passive: true });
   }
 
   // -----------------------------------------------------------

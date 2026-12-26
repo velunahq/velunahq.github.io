@@ -1585,15 +1585,15 @@ html.js .reveal.is-visible {
     display: none;
   }
 
-  .site-header:not(.past-hero) .btn-header-gh,
-  .site-header:not(.past-hero) .menu-toggle {
+  .btn-header-gh,
+  .menu-toggle {
     background-color: transparent;
     border-color: transparent;
     box-shadow: none;
   }
 
-  .site-header:not(.past-hero) .btn-header-gh:hover,
-  .site-header:not(.past-hero) .menu-toggle:hover {
+  .btn-header-gh:hover,
+  .menu-toggle:hover {
     background-color: rgba(255, 255, 255, 0.08);
     border-color: transparent;
   }
