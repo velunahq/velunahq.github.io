@@ -385,14 +385,14 @@ html.js .reveal.is-visible {
   border-color: rgba(255, 255, 255, 0.24);
 }
 
-/* Mobile drawer with smooth slide-in animation */
+/* Fullscreen editorial curtain navigation */
 .drawer-overlay {
   position: fixed;
   inset: 0;
   z-index: 150;
-  background-color: rgba(0, 0, 0, 0.78);
+  background-color: rgba(0, 0, 0, 0.85);
   opacity: 0;
-  transition: opacity 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 280ms ease;
 }
 
 .drawer-overlay[hidden] {
@@ -405,20 +405,32 @@ html.js .reveal.is-visible {
 
 .mobile-drawer {
   position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 160;
-  width: min(340px, 90vw);
-  background-color: #0b0b0b;
-  border-left: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: -24px 0 60px rgba(0, 0, 0, 0.85);
-  padding: 16px 20px max(24px, env(safe-area-inset-bottom));
+  width: 100%;
+  height: 100dvh;
+  background-color: #000000;
+  padding: 0 clamp(20px, 5vw, 40px) max(24px, env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  transform: translateX(100%);
-  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  isolation: isolate;
+  clip-path: inset(0 0 100% 0);
+  opacity: 0;
+  transition: clip-path 420ms cubic-bezier(0.16, 1, 0.3, 1), opacity 280ms ease;
+}
+
+.mobile-drawer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 55%;
+  background: url("bg-silk.jpg") center top / cover no-repeat;
+  opacity: 0.14;
+  pointer-events: none;
+  z-index: -1;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
 }
 
 .mobile-drawer[hidden] {
@@ -426,90 +438,163 @@ html.js .reveal.is-visible {
 }
 
 .mobile-drawer.is-open {
-  transform: translateX(0);
+  clip-path: inset(0 0 0% 0);
+  opacity: 1;
 }
 
 .drawer-header {
+  min-height: var(--header-h);
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 14px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .drawer-close {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 8px;
-  background-color: #141414;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
-  color: var(--fg);
-  transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  transition: color 160ms ease;
+}
+
+.drawer-close svg {
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .drawer-close:hover {
-  background-color: #1f1f1f;
-  border-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.drawer-close:hover svg {
+  transform: rotate(90deg);
 }
 
 .drawer-nav {
+  margin-block: auto;
+  padding-block: 24px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
 }
 
 .drawer-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 48px;
-  padding-inline: 14px;
-  border-radius: 8px;
-  border: 1px solid transparent;
-  font-size: 1rem;
-  font-weight: 500;
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: baseline;
+  gap: 12px;
+  padding-block: clamp(14px, 2.6vh, 22px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   color: var(--fg);
-  transition: background-color 150ms ease, border-color 150ms ease;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 360ms cubic-bezier(0.16, 1, 0.3, 1), transform 360ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
 }
 
-.drawer-link svg {
-  color: var(--fg-muted);
+.drawer-link:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
 }
 
-.drawer-link:hover {
-  background-color: #141414;
-  border-color: rgba(255, 255, 255, 0.08);
+.mobile-drawer.is-open .drawer-link {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: calc(80ms + var(--i, 0) * 50ms);
+}
+
+.drawer-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #6b6b6b;
+  letter-spacing: 0.04em;
+  transition: color 180ms ease;
+}
+
+.drawer-label {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 11vw, 4rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms ease;
+}
+
+.drawer-arrow {
+  align-self: center;
+  color: #6b6b6b;
+  opacity: 0.65;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease, color 180ms ease;
+}
+
+.drawer-link:hover,
+.drawer-link:focus-visible {
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.drawer-link:hover .drawer-label,
+.drawer-link:focus-visible .drawer-label {
+  font-style: italic;
+  transform: translateX(8px);
+  color: #ffffff;
+}
+
+.drawer-link:hover .drawer-num,
+.drawer-link:focus-visible .drawer-num {
+  color: #a3a3a3;
+}
+
+.drawer-link:hover .drawer-arrow,
+.drawer-link:focus-visible .drawer-arrow {
+  opacity: 1;
+  color: #ffffff;
+  transform: translateX(4px);
 }
 
 .drawer-footer {
-  margin-top: auto;
-  padding-top: 20px;
-  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+  padding-top: 18px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 14px;
 }
 
-.drawer-social-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
+.drawer-links-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
 }
 
-.drawer-social-btn {
-  min-height: 44px;
-  padding-inline: 12px;
+.drawer-ext-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
   font-size: 0.875rem;
+  font-weight: 500;
+  color: #c8c8c8;
+  transition: color 160ms ease;
 }
 
-.drawer-dl-btn {
-  width: 100%;
-  min-height: 48px;
+.drawer-ext-link:hover {
+  color: #ffffff;
+}
+
+.drawer-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #666666;
+  letter-spacing: 0.02em;
 }
 
 /* -------------------------------------------------------------
@@ -1503,7 +1588,10 @@ html.js .reveal.is-visible {
 @media (prefers-reduced-motion: reduce) {
   .lightbox,
   .lightbox-inner,
-  .glide-card {
+  .glide-card,
+  .mobile-drawer,
+  .drawer-link,
+  .drawer-close svg {
     transition: none !important;
   }
 }

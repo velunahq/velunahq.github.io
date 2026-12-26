@@ -60,7 +60,7 @@
         drawer.hidden = true;
         if (drawerOverlay) drawerOverlay.hidden = true;
       }
-    }, 320);
+    }, 420);
     if (restoreFocus && menuToggle) menuToggle.focus();
   }
 
