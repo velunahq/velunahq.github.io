@@ -800,9 +800,25 @@ html.js .reveal.is-visible .faq-item:nth-child(n + 7) {
  * Whisper-thin hairline edge, zero cropping on any screenshot pixel.
  * ------------------------------------------------------------- */
 .glide-section {
+  position: relative;
+  isolation: isolate;
   width: 100%;
   overflow: hidden;
   padding-block: 8px clamp(64px, 8vw, 112px);
+}
+
+.glide-section::before {
+  content: "";
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  width: min(980px, 86vw);
+  height: min(460px, 52vw);
+  transform: translate(-50%, -50%);
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.045) 0%, transparent 70%);
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: -1;
 }
 
 .glide-viewport {
@@ -1415,19 +1431,25 @@ html.js .os-tab[aria-selected="true"] {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 6px 6px 14px;
+  padding: 5px 6px 5px 16px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background-color: #0b0b0b;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(180deg, #111111 0%, #0a0a0a 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 4px 12px rgba(0, 0, 0, 0.35);
   min-width: 0;
+  transition: border-color 180ms ease;
+}
+
+.cmd-strip:hover {
+  border-color: rgba(255, 255, 255, 0.18);
 }
 
 .cmd-prompt {
   font-family: var(--font-mono);
   font-size: 0.8125rem;
-  color: var(--fg-muted);
+  color: #5e5e5e;
   flex-shrink: 0;
+  user-select: none;
 }
 
 .cmd-strip code {
@@ -1437,7 +1459,7 @@ html.js .os-tab[aria-selected="true"] {
   white-space: nowrap;
   font-family: var(--font-mono);
   font-size: 0.8125rem;
-  color: var(--fg);
+  color: #e5e5e5;
   padding-block: 6px;
 }
 
@@ -1445,28 +1467,49 @@ html.js .os-tab[aria-selected="true"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 38px;
-  min-width: 72px;
-  padding-inline: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 8px;
+  gap: 6px;
+  min-height: 36px;
+  min-width: 84px;
+  padding-inline: 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
   font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--fg);
-  background: linear-gradient(180deg, #1d1d1d 0%, #141414 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  font-weight: 500;
+  color: #a3a3a3;
+  background: transparent;
+  box-shadow: none;
   flex-shrink: 0;
-  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
 }
 
 .copy-btn:hover {
-  background: linear-gradient(180deg, #272727 0%, #1c1c1c 100%);
-  border-color: rgba(255, 255, 255, 0.28);
-  transform: translateY(-1px);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.1);
 }
 
 .copy-btn:active {
-  transform: translateY(0);
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.copy-btn .copy-icon-done {
+  display: none;
+}
+
+.copy-btn.is-copied,
+.copy-btn.is-copied:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.copy-btn.is-copied .copy-icon-default {
+  display: none;
+}
+
+.copy-btn.is-copied .copy-icon-done {
+  display: block;
 }
 
 .os-note {

@@ -615,8 +615,14 @@
   }
 
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
-    var originalLabel = btn.textContent;
+    var labelEl = btn.querySelector('.copy-label');
+    var originalLabel = labelEl ? labelEl.textContent : btn.textContent;
     var timer = null;
+
+    function setLabel(text) {
+      if (labelEl) labelEl.textContent = text;
+      else btn.textContent = text;
+    }
 
     btn.addEventListener('click', function () {
       var target = document.getElementById(btn.getAttribute('data-copy'));
@@ -624,20 +630,23 @@
       var text = target.textContent.trim();
 
       var onSuccess = function () {
-        btn.textContent = 'Copied';
+        btn.classList.add('is-copied');
+        setLabel('Copied');
         announce('Command copied to clipboard.');
         if (timer) clearTimeout(timer);
         timer = setTimeout(function () {
-          btn.textContent = originalLabel;
+          btn.classList.remove('is-copied');
+          setLabel(originalLabel);
         }, 2000);
       };
 
       var onFail = function () {
-        btn.textContent = 'Failed';
+        btn.classList.remove('is-copied');
+        setLabel('Failed');
         announce('Could not copy command. Select and copy it manually.');
         if (timer) clearTimeout(timer);
         timer = setTimeout(function () {
-          btn.textContent = originalLabel;
+          setLabel(originalLabel);
         }, 2500);
       };
 

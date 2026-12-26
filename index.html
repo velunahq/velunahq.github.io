@@ -540,7 +540,18 @@
             <div class="cmd-strip">
               <span class="cmd-prompt" aria-hidden="true">$</span>
               <code id="cmd-linux">curl -fsSL https://velunahq.github.io/install.sh | bash</code>
-              <button type="button" class="copy-btn" data-copy="cmd-linux">Copy</button>
+              <button type="button" class="copy-btn" data-copy="cmd-linux">
+                <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-label">Copy</span>
+              </button>
             </div>
 
             <p class="os-note">Requires glibc 2.39+ (Ubuntu 24.04+, Debian 13+, Fedora 40+).</p>
@@ -611,7 +622,18 @@
             <div class="cmd-strip">
               <span class="cmd-prompt" aria-hidden="true">$</span>
               <code id="cmd-macos">xattr -dr com.apple.quarantine /Applications/veluna.app</code>
-              <button type="button" class="copy-btn" data-copy="cmd-macos">Copy</button>
+              <button type="button" class="copy-btn" data-copy="cmd-macos">
+                <svg class="copy-icon-default" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="copy-icon-done" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="copy-label">Copy</span>
+              </button>
             </div>
 
             <p class="os-note">Unsigned community build: run the command above once after moving to Applications.</p>
