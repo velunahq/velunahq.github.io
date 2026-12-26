@@ -24,6 +24,53 @@
   }
 
   // -----------------------------------------------------------
+  // 0b. Active desktop nav link indicator on scroll
+  // -----------------------------------------------------------
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-header .nav-link'));
+  if (navLinks.length && 'IntersectionObserver' in window) {
+    var navMap = {};
+    var navSections = [];
+    navLinks.forEach(function (link) {
+      var hash = link.getAttribute('href');
+      if (!hash || hash.charAt(0) !== '#') return;
+      var section = document.getElementById(hash.slice(1));
+      if (section) {
+        navMap[section.id] = link;
+        navSections.push(section);
+      }
+    });
+
+    function setActiveNav(id) {
+      navLinks.forEach(function (link) {
+        var isMatch = id && navMap[id] === link;
+        link.classList.toggle('is-active', !!isMatch);
+        if (isMatch) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    var navObserver = new IntersectionObserver(function (entries) {
+      if (window.scrollY < 120) {
+        setActiveNav(null);
+        return;
+      }
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          setActiveNav(entry.target.id);
+        }
+      });
+    }, { rootMargin: '-32% 0px -58% 0px', threshold: 0 });
+
+    navSections.forEach(function (sec) {
+      navObserver.observe(sec);
+    });
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY < 120) setActiveNav(null);
+    }, { passive: true });
+  }
+
+  // -----------------------------------------------------------
   // 1. Mobile navigation drawer
   // -----------------------------------------------------------
   var menuToggle = document.getElementById('menu-toggle');
@@ -100,7 +147,7 @@
   // -----------------------------------------------------------
   // Accessible tablist helper (click + Arrow/Home/End)
   // -----------------------------------------------------------
-  function initTablist(tabs, vertical) {
+  function initTablist(tabs, vertical, onActivate) {
     if (!tabs.length) return function () {};
 
     function activate(tab, moveFocus) {
@@ -112,6 +159,7 @@
         var panel = panelId ? document.getElementById(panelId) : null;
         if (panel) panel.hidden = !selected;
       });
+      if (onActivate) onActivate(tab);
       if (moveFocus) tab.focus();
     }
 
@@ -439,7 +487,22 @@
   // 3. OS Download tabs + client OS detection
   // -----------------------------------------------------------
   var osTabs = Array.prototype.slice.call(document.querySelectorAll('.os-tab'));
-  var activateOsTab = initTablist(osTabs, false);
+  var osIndicator = document.getElementById('os-tab-indicator');
+
+  function syncOsIndicator(tab, instant) {
+    if (!osIndicator || !tab) return;
+    if (instant) osIndicator.classList.add('is-instant');
+    osIndicator.style.transform = 'translateX(' + tab.offsetLeft + 'px)';
+    osIndicator.style.width = tab.offsetWidth + 'px';
+    if (instant) {
+      void osIndicator.offsetWidth;
+      osIndicator.classList.remove('is-instant');
+    }
+  }
+
+  var activateOsTab = initTablist(osTabs, false, function (tab) {
+    syncOsIndicator(tab, false);
+  });
 
   var ua = navigator.userAgent || '';
   var isMobile = /Android|iPhone|iPad|iPod/i.test(ua) ||
@@ -461,15 +524,31 @@
         ? { tabId: 'tab-macos', label: 'macOS' }
         : null;
 
+  var activeOsTab = osTabs[0] || null;
   if (detected) {
     var detectedTab = document.getElementById(detected.tabId);
     if (detectedTab) {
+      activeOsTab = detectedTab;
       activateOsTab(detectedTab, false);
     }
     var heroLabel = document.getElementById('hero-dl-label');
     if (heroLabel) {
       heroLabel.textContent = 'Download for ' + detected.label;
     }
+  }
+
+  if (activeOsTab) syncOsIndicator(activeOsTab, true);
+
+  window.addEventListener('resize', function () {
+    var current = document.querySelector('.os-tab[aria-selected="true"]');
+    if (current) syncOsIndicator(current, true);
+  }, { passive: true });
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () {
+      var current = document.querySelector('.os-tab[aria-selected="true"]');
+      if (current) syncOsIndicator(current, true);
+    });
   }
 
   // -----------------------------------------------------------
