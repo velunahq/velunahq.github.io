@@ -1519,47 +1519,83 @@ html.js .os-tab[aria-selected="true"] {
   justify-content: center;
   gap: 6px;
   min-height: 36px;
-  min-width: 84px;
-  padding-inline: 12px;
-  border: 1px solid transparent;
-  border-radius: 7px;
+  min-width: 76px;
+  padding-inline: 8px;
+  border: none;
+  border-radius: 6px;
   font-size: 0.8125rem;
   font-weight: 500;
-  color: #a3a3a3;
+  color: #8c8c8c;
   background: transparent;
   box-shadow: none;
   flex-shrink: 0;
-  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  transition: color 160ms ease, transform 140ms ease;
 }
 
 .copy-btn:hover {
-  background-color: rgba(255, 255, 255, 0.08);
+  background: transparent;
+  border: none;
   color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.1);
 }
 
 .copy-btn:active {
-  background-color: rgba(255, 255, 255, 0.12);
-}
-
-.copy-btn .copy-icon-done {
-  display: none;
+  transform: scale(0.96);
 }
 
 .copy-btn.is-copied,
 .copy-btn.is-copied:hover {
-  background-color: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #ffffff;
+  background: transparent;
+  border: none;
   box-shadow: none;
+  color: #ffffff;
+}
+
+.copy-icons {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.copy-icon-default,
+.copy-icon-done {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.copy-icon-default {
+  opacity: 1;
+  transform: scale(1) rotate(0deg);
+}
+
+.copy-icon-done {
+  opacity: 0;
+  transform: scale(0.55) rotate(-16deg);
+}
+
+.copy-icon-done polyline {
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+  transition: stroke-dashoffset 280ms cubic-bezier(0.16, 1, 0.3, 1) 60ms;
 }
 
 .copy-btn.is-copied .copy-icon-default {
-  display: none;
+  opacity: 0;
+  transform: scale(0.55) rotate(12deg);
 }
 
 .copy-btn.is-copied .copy-icon-done {
-  display: block;
+  opacity: 1;
+  transform: scale(1) rotate(0deg);
+}
+
+.copy-btn.is-copied .copy-icon-done polyline {
+  stroke-dashoffset: 0;
 }
 
 .os-note {
@@ -2056,6 +2092,12 @@ html.js .os-tab[aria-selected="true"] {
 
   .os-panel:not([hidden]) {
     animation: none !important;
+  }
+
+  .copy-icon-default,
+  .copy-icon-done,
+  .copy-icon-done polyline {
+    transition: none !important;
   }
 }
 
