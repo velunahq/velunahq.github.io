@@ -297,9 +297,73 @@
       });
     }
     if (lightbox) {
+      var lbTouchStartX = 0;
+      var lbTouchStartY = 0;
+      var lbSwipeX = 0;
+      var lbSwiping = false;
+      var lbTouchActive = false;
+
       lightbox.addEventListener('click', function (e) {
         if (e.target === lightbox) closeLightbox();
       });
+
+      lightbox.addEventListener('touchstart', function (e) {
+        if (!lightboxOpen || e.touches.length !== 1) return;
+        lbTouchStartX = e.touches[0].clientX;
+        lbTouchStartY = e.touches[0].clientY;
+        lbSwipeX = 0;
+        lbSwiping = false;
+        lbTouchActive = true;
+      }, { passive: true });
+
+      lightbox.addEventListener('touchmove', function (e) {
+        if (!lbTouchActive || e.touches.length !== 1) {
+          lbTouchActive = false;
+          return;
+        }
+        var dx = e.touches[0].clientX - lbTouchStartX;
+        var dy = e.touches[0].clientY - lbTouchStartY;
+
+        if (!lbSwiping) {
+          if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+            lbSwiping = true;
+          } else if (Math.abs(dy) > 12) {
+            lbTouchActive = false;
+            return;
+          }
+        }
+
+        if (lbSwiping) {
+          e.preventDefault();
+          lbSwipeX = dx;
+          if (!prefersReduced && lightboxImg) {
+            lightboxImg.style.transition = 'none';
+            lightboxImg.style.transform = 'translateX(' + (dx * 0.42).toFixed(1) + 'px)';
+            lightboxImg.style.opacity = Math.max(0.55, 1 - Math.abs(dx) / 420).toFixed(3);
+          }
+        }
+      }, { passive: false });
+
+      function endLightboxSwipe() {
+        if (lbSwiping) {
+          if (Math.abs(lbSwipeX) >= 48) {
+            renderLightbox(lbSwipeX < 0 ? lightboxIndex + 1 : lightboxIndex - 1);
+          }
+          if (lightboxImg) {
+            lightboxImg.style.transition = prefersReduced
+              ? 'none'
+              : 'transform 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 220ms ease';
+            lightboxImg.style.transform = '';
+            lightboxImg.style.opacity = '';
+          }
+        }
+        lbTouchActive = false;
+        lbSwiping = false;
+        lbSwipeX = 0;
+      }
+
+      lightbox.addEventListener('touchend', endLightboxSwipe, { passive: true });
+      lightbox.addEventListener('touchcancel', endLightboxSwipe, { passive: true });
     }
 
     document.addEventListener('keydown', function (e) {
