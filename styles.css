@@ -870,9 +870,9 @@ html.js .reveal.is-visible {
 
 .tracklist-row {
   display: grid;
-  grid-template-columns: 56px minmax(0, 0.42fr) minmax(0, 0.58fr);
+  grid-template-columns: 36px minmax(0, 0.42fr) minmax(0, 0.58fr);
   gap: 24px;
-  align-items: baseline;
+  align-items: start;
   padding: 24px 12px;
   border-bottom: 1px solid var(--border);
   transition: background-color 180ms ease;
@@ -882,16 +882,16 @@ html.js .reveal.is-visible {
   background-color: rgba(255, 255, 255, 0.025);
 }
 
-.tracklist-num {
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  font-weight: 500;
-  color: var(--fg-muted);
+.tracklist-icon {
+  display: inline-flex;
+  align-items: center;
+  color: #7a7a7a;
+  margin-top: 3px;
   transition: color 180ms ease;
 }
 
-.tracklist-row:hover .tracklist-num {
-  color: var(--fg);
+.tracklist-row:hover .tracklist-icon {
+  color: #ffffff;
 }
 
 .tracklist-title {
@@ -1442,20 +1442,6 @@ html.js .reveal.is-visible {
   transform: translateX(4px);
 }
 
-.faq-num {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--fg-muted);
-  flex-shrink: 0;
-  transition: color 180ms ease;
-}
-
-.faq-item summary:hover .faq-num,
-.faq-item[open] .faq-num {
-  color: var(--fg);
-}
-
 .faq-icon {
   font-family: var(--font-mono);
   font-size: 1.25rem;
@@ -1475,7 +1461,7 @@ html.js .reveal.is-visible {
 }
 
 .faq-answer {
-  padding: 0 28px 24px 34px;
+  padding: 0 28px 24px 4px;
   font-size: 0.9375rem;
   color: var(--fg-muted);
   line-height: 1.7;
@@ -1491,64 +1477,164 @@ html.js .reveal.is-visible {
   word-break: break-word;
 }
 
-.closing-row {
-  margin-top: clamp(64px, 8vw, 96px);
-  padding-top: clamp(32px, 4vw, 48px);
+/* -------------------------------------------------------------
+ * 6. CLOSING BOOKEND & ARCHITECTURAL FOOTER
+ * ------------------------------------------------------------- */
+.closing-section {
+  padding-block: clamp(72px, 9vw, 120px);
   border-top: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
+}
+
+.closing-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.44fr) minmax(0, 0.56fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
 }
 
 .closing-title {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
   font-weight: 700;
-  letter-spacing: -0.03em;
+  line-height: 1;
+  letter-spacing: -0.035em;
   color: var(--fg);
 }
 
-.closing-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+.closing-lead {
+  margin-top: 14px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fg-muted);
+  max-width: 38ch;
 }
 
-/* Footer */
-.site-footer {
+.closing-list {
+  display: flex;
+  flex-direction: column;
   border-top: 1px solid var(--border);
-  padding-block: 32px max(28px, env(safe-area-inset-bottom));
 }
 
-.footer-top {
-  display: flex;
+.closing-item {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-  padding-bottom: 20px;
+  gap: 16px;
+  padding: 20px 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--fg);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.closing-item:hover {
+  background-color: rgba(255, 255, 255, 0.025);
+  border-bottom-color: rgba(255, 255, 255, 0.24);
+}
+
+.closing-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7a7a7a;
+  transition: color 160ms ease;
+}
+
+.closing-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.closing-item-title {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--fg);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.closing-item-desc {
+  font-size: 0.875rem;
+  color: var(--fg-muted);
+  line-height: 1.45;
+}
+
+.closing-arrow {
+  color: #666666;
+  flex-shrink: 0;
+  transition: color 160ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.closing-item:hover .closing-icon {
+  color: #ffffff;
+}
+
+.closing-item:hover .closing-item-title {
+  transform: translateX(4px);
+}
+
+.closing-item:hover .closing-arrow {
+  color: #ffffff;
+  transform: translate(2px, -2px);
+}
+
+.site-footer {
+  position: relative;
+  border-top: 1px solid var(--border);
+  padding-top: clamp(56px, 7vw, 84px);
+  overflow: hidden;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 56px);
+  padding-bottom: clamp(40px, 5vw, 56px);
   border-bottom: 1px solid var(--border);
 }
 
-.footer-links {
+.footer-brand {
   display: flex;
-  flex-wrap: wrap;
-  gap: 4px 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
 }
 
-.footer-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+.footer-tagline {
   font-size: 0.875rem;
-  color: var(--fg-muted);
+  line-height: 1.6;
+  color: #7e7e7e;
+  max-width: 30ch;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-col-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.footer-col a {
+  font-size: 0.875rem;
+  color: #a3a3a3;
+  width: fit-content;
+  padding-block: 3px;
   transition: color 150ms ease;
 }
 
-.footer-links a:hover {
-  color: var(--fg);
+.footer-col a:hover {
+  color: #ffffff;
 }
 
 .footer-bottom {
@@ -1557,22 +1643,50 @@ html.js .reveal.is-visible {
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  padding-top: 16px;
+  padding-block: 20px 12px;
   font-size: 0.8125rem;
-  color: var(--fg-muted);
+  color: #6e6e6e;
 }
 
 .back-to-top {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  color: var(--fg);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  gap: 6px;
+  min-height: 36px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #a3a3a3;
+  transition: color 160ms ease;
+}
+
+.back-to-top svg {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .back-to-top:hover {
-  color: var(--accent);
+  color: #ffffff;
+}
+
+.back-to-top:hover svg {
+  transform: translateY(-2px);
+}
+
+.footer-wordmark {
+  width: 100%;
+  text-align: center;
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-size: clamp(5rem, 22vw, 15rem);
+  font-weight: 400;
+  line-height: 0.76;
+  letter-spacing: -0.04em;
+  user-select: none;
+  pointer-events: none;
+  margin-top: 8px;
+  padding-bottom: max(4px, env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.015) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 /* -------------------------------------------------------------
@@ -1693,7 +1807,8 @@ html.js .reveal.is-visible {
 @media (max-width: 960px) {
   .promo-head,
   .download-layout,
-  .faq-grid {
+  .faq-grid,
+  .closing-grid {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
   }
@@ -1707,8 +1822,8 @@ html.js .reveal.is-visible {
   }
 
   .tracklist-row {
-    grid-template-columns: 44px minmax(0, 1fr);
-    gap: 6px 16px;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 6px 14px;
     padding: 20px 8px;
   }
 
@@ -1733,6 +1848,14 @@ html.js .reveal.is-visible {
   .glide-card {
     width: min(740px, 84vw);
   }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1744,11 +1867,21 @@ html.js .reveal.is-visible {
     padding-block: 44px 32px;
   }
 
-  .hero-actions,
-  .closing-actions {
+  .hero-actions {
     width: 100%;
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .closing-item {
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 18px 4px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
   }
 
   .copy-btn {
@@ -1783,7 +1916,7 @@ html.js .reveal.is-visible {
   }
 
   .tracklist-row {
-    grid-template-columns: 36px minmax(0, 1fr);
+    grid-template-columns: 28px minmax(0, 1fr);
     padding: 18px 4px;
   }
 
